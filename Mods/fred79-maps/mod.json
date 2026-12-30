@@ -36,5 +36,8 @@
     "community-patches.mithrilenhancements",
     "maps-converted-from-era.grzegorz-vii-maps"
   ],
-  "keepDisabled": false
+  "keepDisabled": false,
+  "softDepends": [
+    "hota.factory"
+  ]
 }
