@@ -1,14 +1,10 @@
 {
   "name": "Maps Converted from ERA",
   "author": "Fred79 and Grzegorz VII",
-  "version": "0.1.3",
+  "version": "1.0.0",
   "modType": "Maps",
   "compatibility": {
     "min": "1.8.0"
   },
-  "description": "Select one collection per preset. Fred79 Maps includes global creature and spell changes.",
-  "conflicts": [
-    "maps-by-fred79",
-    "fred79-mapz"
-  ]
+  "description": "Select one collection per preset. Fred79 Maps includes global creature and spell changes."
 }
