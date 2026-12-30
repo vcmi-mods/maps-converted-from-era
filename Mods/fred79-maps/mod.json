@@ -1,43 +1,43 @@
 {
-  "name": "Fred79 Maps",
-  "author": "Fred79",
-  "version": "0.4.2",
-  "modType": "Maps",
-  "depends": [
-    "fred79-objects",
-    "wake-of-gods.mapsupport",
-    "wake-of-gods.creatures",
-    "wake-of-gods.level8units",
-    "wake-of-gods.mapobjects.mirrorofthehomeway",
-    "wake-of-gods.messengersandemissaries"
-  ],
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "description": "Domination and The Dark Alliance. Includes the original creature and spell changes. Use a dedicated preset. Stack Experience is disabled.",
-  "objects": [
-    "config/fredSites"
-  ],
-  "creatures": [
-    "config/fredUnits"
-  ],
-  "spells": [
-    "config/fredSpells"
-  ],
-  "settings": {
-    "modules": {
-      "stackExperience": false
-    }
-  },
-  "conflicts": [
-    "wake-of-gods.stackexperience",
-    "wake-of-gods.mithril.mithrilenhancements",
-    "wake-of-gods.woggraphicfix.wf_creatures",
-    "community-patches.mithrilenhancements",
-    "maps-converted-from-era.grzegorz-vii-maps"
-  ],
-  "keepDisabled": false,
-  "softDepends": [
-    "hota.factory"
-  ]
+	"name" : "Fred79 Maps",
+	"author" : "Fred79",
+	"version" : "0.4.2",
+	"modType" : "Maps",
+	"depends" : [
+		"fred79-objects",
+		"wake-of-gods.mapsupport",
+		"wake-of-gods.creatures",
+		"wake-of-gods.level8units",
+		"wake-of-gods.mapobjects.mirrorofthehomeway",
+		"wake-of-gods.messengersandemissaries"
+	],
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"description" : "Domination and The Dark Alliance. Includes the original creature and spell changes. Use a dedicated preset. Stack Experience is disabled.",
+	"objects" : [
+		"config/fredSites"
+	],
+	"creatures" : [
+		"config/fredUnits"
+	],
+	"spells" : [
+		"config/fredSpells"
+	],
+	"settings" : {
+		"modules" : {
+			"stackExperience" : false
+		}
+	},
+	"conflicts" : [
+		"wake-of-gods.stackexperience",
+		"wake-of-gods.mithril.mithrilenhancements",
+		"wake-of-gods.woggraphicfix.wf_creatures",
+		"community-patches.mithrilenhancements",
+		"maps-converted-from-era.grzegorz-vii-maps"
+	],
+	"keepDisabled" : false,
+	"softDepends" : [
+		"hota.factory"
+	]
 }
