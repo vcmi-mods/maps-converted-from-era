@@ -1,0 +1,8 @@
+{
+	"mod.name" : "Maps Converted from ERA",
+	"mod.description" : "Select one collection per preset. Fred79 Maps includes global creature and spell changes.",
+	"mod.fred79-maps.name" : "Fred79 Maps",
+	"mod.fred79-maps.description" : "Domination and The Dark Alliance. Includes the original creature and spell changes. Use a dedicated preset. Stack Experience is disabled.",
+	"mod.grzegorz-vii-maps.name" : "Grzegorz VII Maps",
+	"mod.grzegorz-vii-maps.description" : "Black Forest, Cronnarch's Wrath and Local Affairs. English by default. Polish text available for Black Forest and Local Affairs. ERA WoG settings are not applied."
+}

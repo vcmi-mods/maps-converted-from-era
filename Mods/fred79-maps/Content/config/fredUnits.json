@@ -1,3881 +1,3881 @@
 {
-  "core:pikeman": {
-    "graphics": {
-      "animation": "fredUnits/CPKMAN",
-      "iconLarge": "fredUnits/0Large",
-      "iconSmall": "fredUnits/0Small",
-      "map": "fredMaps/AVWPIKE",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.15,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:halberdier": {
-    "graphics": {
-      "animation": "fredUnits/CHALBD",
-      "iconLarge": "fredUnits/1Large",
-      "iconSmall": "fredUnits/1Small",
-      "map": "fredUnits/AVWPIKX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.9,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:archer": {
-    "graphics": {
-      "animation": "fredUnits/CLCBOW",
-      "iconLarge": "fredUnits/2Large",
-      "iconSmall": "fredUnits/2Small",
-      "map": "fredMaps/AVWLCRS",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:marksman": {
-    "graphics": {
-      "animation": "fredUnits/CHCBOW",
-      "iconLarge": "fredUnits/3Large",
-      "iconSmall": "fredUnits/3Small",
-      "map": "fredMaps/AVWHCRS",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:griffin": {
-    "graphics": {
-      "animation": "fredUnits/CGRIFF",
-      "iconLarge": "fredUnits/4Large",
-      "iconSmall": "fredUnits/4Small",
-      "map": "fredMaps/AVWGRIF",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:royalGriffin": {
-    "graphics": {
-      "animation": "fredUnits/CRGRIF",
-      "iconLarge": "fredUnits/5Large",
-      "iconSmall": "fredUnits/5Small",
-      "map": "fredUnits/AVWGRIX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.05,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:swordsman": {
-    "graphics": {
-      "animation": "fredUnits/CSWORD",
-      "iconLarge": "fredUnits/6Large",
-      "iconSmall": "fredUnits/6Small",
-      "map": "fredMaps/AVWSWRD0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.87,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:crusader": {
-    "graphics": {
-      "animation": "fredUnits/CCRUSD",
-      "iconLarge": "fredUnits/7Large",
-      "iconSmall": "fredUnits/7Small",
-      "map": "fredUnits/AVWSWRX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.95,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:monk": {
-    "graphics": {
-      "animation": "fredUnits/CMONKK",
-      "iconLarge": "fredUnits/8Large",
-      "iconSmall": "fredUnits/8Small",
-      "map": "fredMaps/AVWMONK",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:zealot": {
-    "graphics": {
-      "animation": "fredUnits/CZEALT",
-      "iconLarge": "fredUnits/9Large",
-      "iconSmall": "fredUnits/9Small",
-      "map": "fredUnits/AVWMONX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:cavalier": {
-    "graphics": {
-      "animation": "fredUnits/CCAVLR",
-      "iconLarge": "fredUnits/10Large",
-      "iconSmall": "fredUnits/10Small",
-      "map": "fredMaps/AVWCVLR0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:champion": {
-    "graphics": {
-      "animation": "fredUnits/CCHAMP",
-      "iconLarge": "fredUnits/11Large",
-      "iconSmall": "fredUnits/11Small",
-      "map": "fredMaps/AVWCVLX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.9,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:angel": {
-    "graphics": {
-      "animation": "fredUnits/CANGEL",
-      "iconLarge": "fredUnits/12Large",
-      "iconSmall": "fredUnits/12Small",
-      "map": "fredMaps/AVWANGL",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.82,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:archangel": {
-    "graphics": {
-      "animation": "fredUnits/CRANGL",
-      "iconLarge": "fredUnits/13Large",
-      "iconSmall": "fredUnits/13Small",
-      "map": "fredUnits/AVWARCH",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.82,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:centaur": {
-    "graphics": {
-      "animation": "fredUnits/CCENTR",
-      "iconLarge": "fredUnits/14Large",
-      "iconSmall": "fredUnits/14Small",
-      "map": "fredMaps/AVWCENT0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    },
-    "shots": 12
-  },
-  "core:centaurCaptain": {
-    "graphics": {
-      "animation": "fredUnits/CECENT",
-      "iconLarge": "fredUnits/15Large",
-      "iconSmall": "fredUnits/15Small",
-      "map": "fredUnits/AVWCENX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    },
-    "shots": 12
-  },
-  "core:dwarf": {
-    "graphics": {
-      "animation": "fredUnits/CDWARF",
-      "iconLarge": "fredUnits/16Large",
-      "iconSmall": "fredUnits/16Small",
-      "map": "fredMaps/AVWDWRF0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.98,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:battleDwarf": {
-    "graphics": {
-      "animation": "fredUnits/CBDWAR",
-      "iconLarge": "fredUnits/17Large",
-      "iconSmall": "fredUnits/17Small",
-      "map": "fredUnits/AVWDWRX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.97,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:woodElf": {
-    "graphics": {
-      "animation": "fredUnits/CELF",
-      "iconLarge": "fredUnits/18Large",
-      "iconSmall": "fredUnits/18Small",
-      "map": "fredMaps/AVWELFW0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:grandElf": {
-    "graphics": {
-      "animation": "fredUnits/CGRELF",
-      "iconLarge": "fredUnits/19Large",
-      "iconSmall": "fredUnits/19Small",
-      "map": "fredUnits/AVWELFX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:pegasus": {
-    "graphics": {
-      "animation": "fredUnits/CPEGAS",
-      "iconLarge": "fredUnits/20Large",
-      "iconSmall": "fredUnits/20Small",
-      "map": "fredMaps/AVWPEGA0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.72,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:silverPegasus": {
-    "graphics": {
-      "animation": "fredUnits/CAPEGS",
-      "iconLarge": "fredUnits/21Large",
-      "iconSmall": "fredUnits/21Small",
-      "map": "fredUnits/AVWPEGX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.72,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:dendroidGuard": {
-    "graphics": {
-      "animation": "fredUnits/CTREE",
-      "iconLarge": "fredUnits/22Large",
-      "iconSmall": "fredUnits/22Small",
-      "map": "fredMaps/AVWTREE0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.55,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:dendroidSoldier": {
-    "graphics": {
-      "animation": "fredUnits/CBTREE",
-      "iconLarge": "fredUnits/23Large",
-      "iconSmall": "fredUnits/23Small",
-      "map": "fredUnits/AVWTREX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.55,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:unicorn": {
-    "graphics": {
-      "animation": "fredUnits/CUNICO",
-      "iconLarge": "fredUnits/24Large",
-      "iconSmall": "fredUnits/24Small",
-      "map": "fredMaps/AVWUNIC0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.2,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:warUnicorn": {
-    "graphics": {
-      "animation": "fredUnits/CWUNIC",
-      "iconLarge": "fredUnits/25Large",
-      "iconSmall": "fredUnits/25Small",
-      "map": "fredMaps/AVWUNIX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.2,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:greenDragon": {
-    "graphics": {
-      "animation": "fredUnits/CGDRAG",
-      "iconLarge": "fredUnits/26Large",
-      "iconSmall": "fredUnits/26Small",
-      "map": "fredMaps/AVWDRAG0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:goldDragon": {
-    "graphics": {
-      "animation": "fredUnits/CDDRAG",
-      "iconLarge": "fredUnits/27Large",
-      "iconSmall": "fredUnits/27Small",
-      "map": "fredMaps/AVWDRAX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:gremlin": {
-    "graphics": {
-      "animation": "fredUnits/CGREMA",
-      "iconLarge": "fredUnits/28Large",
-      "iconSmall": "fredUnits/28Small",
-      "map": "fredUnits/AVWGREM0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:masterGremlin": {
-    "graphics": {
-      "animation": "fredUnits/CGREMM",
-      "iconLarge": "fredUnits/29Large",
-      "iconSmall": "fredUnits/29Small",
-      "map": "fredUnits/AVWGREX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.75,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:stoneGargoyle": {
-    "graphics": {
-      "animation": "fredUnits/CGARGO",
-      "iconLarge": "fredUnits/30Large",
-      "iconSmall": "fredUnits/30Small",
-      "map": "fredMaps/AVWGARG0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.7,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:obsidianGargoyle": {
-    "graphics": {
-      "animation": "fredUnits/COGARG",
-      "iconLarge": "fredUnits/31Large",
-      "iconSmall": "fredUnits/31Small",
-      "map": "fredUnits/AVWGARX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.7,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:ironGolem": {
-    "graphics": {
-      "animation": "fredUnits/CSGOLE",
-      "iconLarge": "fredUnits/32Large",
-      "iconSmall": "fredUnits/32Small",
-      "map": "fredMaps/AVWGOLM0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.2,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:stoneGolem": {
-    "graphics": {
-      "animation": "fredUnits/CIGOLE",
-      "iconLarge": "fredUnits/33Large",
-      "iconSmall": "fredUnits/33Small",
-      "map": "fredUnits/AVWGOLX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.45,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:mage": {
-    "graphics": {
-      "animation": "fredUnits/CMAGE",
-      "iconLarge": "fredUnits/34Large",
-      "iconSmall": "fredUnits/34Small",
-      "map": "fredMaps/AVWMAGE0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:archMage": {
-    "graphics": {
-      "animation": "fredUnits/CAMAGE",
-      "iconLarge": "fredUnits/35Large",
-      "iconSmall": "fredUnits/35Small",
-      "map": "fredMaps/AVWMAGX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:genie": {
-    "graphics": {
-      "animation": "fredUnits/CGENIE",
-      "iconLarge": "fredUnits/36Large",
-      "iconSmall": "fredUnits/36Small",
-      "map": "fredMaps/AVWGENI0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:masterGenie": {
-    "graphics": {
-      "animation": "fredUnits/CSULTA",
-      "iconLarge": "fredUnits/37Large",
-      "iconSmall": "fredUnits/37Small",
-      "map": "fredUnits/AVWGENX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:naga": {
-    "graphics": {
-      "animation": "fredUnits/CNAGA",
-      "iconLarge": "fredUnits/38Large",
-      "iconSmall": "fredUnits/38Small",
-      "map": "fredMaps/AVWNAGA0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:nagaQueen": {
-    "graphics": {
-      "animation": "fredUnits/CNAGAG",
-      "iconLarge": "fredUnits/39Large",
-      "iconSmall": "fredUnits/39Small",
-      "map": "fredUnits/AVWNAGX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:giant": {
-    "graphics": {
-      "animation": "fredUnits/CLTITA",
-      "iconLarge": "fredUnits/40Large",
-      "iconSmall": "fredUnits/40Small",
-      "map": "fredMaps/AVWTITN0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.38,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:titan": {
-    "graphics": {
-      "animation": "fredUnits/CGTITA",
-      "iconLarge": "fredUnits/41Large",
-      "iconSmall": "fredUnits/41Small",
-      "map": "fredUnits/AVWTITX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.38,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:imp": {
-    "graphics": {
-      "animation": "fredUnits/CIMP",
-      "iconLarge": "fredUnits/42Large",
-      "iconSmall": "fredUnits/42Small",
-      "map": "fredMaps/AVWIMP0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Lilin",
-      "plural": "Lilin"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 50
-    },
-    "fightValue": 50,
-    "aiValue": 50,
-    "growth": 15,
-    "horde": 8,
-    "hitPoints": 4,
-    "speed": 5,
-    "attack": 2,
-    "defense": 3,
-    "damage": {
-      "min": 1,
-      "max": 2
-    },
-    "abilities": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "core:familiar": {
-    "graphics": {
-      "animation": "fredUnits/CFAMIL",
-      "iconLarge": "fredUnits/43Large",
-      "iconSmall": "fredUnits/43Small",
-      "map": "fredMaps/AVWIMPX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Succubus",
-      "plural": "Succubi"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 60
-    },
-    "fightValue": 60,
-    "aiValue": 60,
-    "growth": 15,
-    "horde": 8,
-    "hitPoints": 4,
-    "speed": 7,
-    "attack": 4,
-    "defense": 4,
-    "damage": {
-      "min": 1,
-      "max": 2
-    },
-    "abilities": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "core:gog": {
-    "graphics": {
-      "animation": "fredUnits/CGOG",
-      "iconLarge": "fredUnits/44Large",
-      "iconSmall": "fredUnits/44Small",
-      "map": "fredMaps/AVWGOG0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.27,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:magog": {
-    "graphics": {
-      "animation": "fredUnits/CMAGOG",
-      "iconLarge": "fredUnits/45Large",
-      "iconSmall": "fredUnits/45Small",
-      "map": "fredUnits/AVWGOGX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.33,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:hellHound": {
-    "graphics": {
-      "animation": "fredUnits/CHHOUN",
-      "iconLarge": "fredUnits/46Large",
-      "iconSmall": "fredUnits/46Small",
-      "map": "fredMaps/AVWHOUN0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:cerberus": {
-    "graphics": {
-      "animation": "fredUnits/CCERBU",
-      "iconLarge": "fredUnits/47Large",
-      "iconSmall": "fredUnits/47Small",
-      "map": "fredUnits/AVWHOUX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:demon": {
-    "graphics": {
-      "animation": "fredUnits/COHDEM",
-      "iconLarge": "fredUnits/48Large",
-      "iconSmall": "fredUnits/48Small",
-      "map": "fredMaps/AVWDEMN0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.93,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:hornedDemon": {
-    "graphics": {
-      "animation": "fredUnits/CTHDEM",
-      "iconLarge": "fredUnits/49Large",
-      "iconSmall": "fredUnits/49Small",
-      "map": "fredUnits/AVWDEMX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.93,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:pitFiend": {
-    "graphics": {
-      "animation": "fredUnits/CPFIEN",
-      "iconLarge": "fredUnits/50Large",
-      "iconSmall": "fredUnits/50Small",
-      "map": "fredMaps/AVWPITF0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:pitLord": {
-    "graphics": {
-      "animation": "fredUnits/CPFOE",
-      "iconLarge": "fredUnits/51Large",
-      "iconSmall": "fredUnits/51Small",
-      "map": "fredUnits/AVWPITX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:efreet": {
-    "graphics": {
-      "animation": "fredUnits/CEFREE",
-      "iconLarge": "fredUnits/52Large",
-      "iconSmall": "fredUnits/52Small",
-      "map": "fredMaps/AVWEFRE0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:efreetSultan": {
-    "graphics": {
-      "animation": "fredUnits/CEFRES",
-      "iconLarge": "fredUnits/53Large",
-      "iconSmall": "fredUnits/53Small",
-      "map": "fredUnits/AVWEFRX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:devil": {
-    "graphics": {
-      "animation": "fredUnits/CDEVIL",
-      "iconLarge": "fredUnits/54Large",
-      "iconSmall": "fredUnits/54Small",
-      "map": "fredUnits/AVWDEVL0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:archDevil": {
-    "graphics": {
-      "animation": "fredUnits/CADEVL",
-      "iconLarge": "fredUnits/55Large",
-      "iconSmall": "fredUnits/55Small",
-      "map": "fredUnits/AVWDEVX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:skeleton": {
-    "graphics": {
-      "animation": "fredUnits/CSKELE",
-      "iconLarge": "fredUnits/56Large",
-      "iconSmall": "fredUnits/56Small",
-      "map": "fredMaps/AVWSKEL0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:skeletonWarrior": {
-    "graphics": {
-      "animation": "fredUnits/CWSKEL",
-      "iconLarge": "fredUnits/57Large",
-      "iconSmall": "fredUnits/57Small",
-      "map": "fredUnits/AVWSKEX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:walkingDead": {
-    "graphics": {
-      "animation": "fredUnits/CZOMBI",
-      "iconLarge": "fredUnits/58Large",
-      "iconSmall": "fredUnits/58Small",
-      "map": "fredMaps/AVWZOMB0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.3,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:zombieLord": {
-    "graphics": {
-      "animation": "fredUnits/CZOMLO",
-      "iconLarge": "fredUnits/59Large",
-      "iconSmall": "fredUnits/59Small",
-      "map": "fredMaps/AVWZOMX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.3,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:wight": {
-    "graphics": {
-      "animation": "fredUnits/CWIGHT",
-      "iconLarge": "fredUnits/60Large",
-      "iconSmall": "fredUnits/60Small",
-      "map": "fredMaps/AVWWIGH",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:wraith": {
-    "graphics": {
-      "animation": "fredUnits/CWRAIT",
-      "iconLarge": "fredUnits/61Large",
-      "iconSmall": "fredUnits/61Small",
-      "map": "fredMaps/AVWWIGX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:vampire": {
-    "graphics": {
-      "animation": "FMONSZ06",
-      "iconLarge": "fredUnits/62Large",
-      "iconSmall": "fredUnits/62Small",
-      "map": "FMONS006",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:vampireLord": {
-    "graphics": {
-      "animation": "FMONSZ07",
-      "iconLarge": "fredUnits/63Large",
-      "iconSmall": "fredUnits/63Small",
-      "map": "FMONS007",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Nosferatu",
-      "plural": "Nosferatu"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 500
-    },
-    "fightValue": 652,
-    "aiValue": 783,
-    "growth": 4,
-    "horde": 0,
-    "hitPoints": 40,
-    "speed": 9,
-    "attack": 10,
-    "defense": 10,
-    "damage": {
-      "min": 5,
-      "max": 8
-    }
-  },
-  "core:lich": {
-    "graphics": {
-      "animation": "fredUnits/CLICH",
-      "iconLarge": "fredUnits/64Large",
-      "iconSmall": "fredUnits/64Small",
-      "map": "fredMaps/AVWLICH0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:powerLich": {
-    "graphics": {
-      "animation": "fredUnits/CPLICH",
-      "iconLarge": "fredUnits/65Large",
-      "iconSmall": "fredUnits/65Small",
-      "map": "fredMaps/AVWLICX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:blackKnight": {
-    "graphics": {
-      "animation": "fredUnits/CBKNIG",
-      "iconLarge": "fredUnits/66Large",
-      "iconSmall": "fredUnits/66Small",
-      "map": "fredMaps/AVWBKNI0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.9,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:dreadKnight": {
-    "graphics": {
-      "animation": "fredUnits/CBLORD",
-      "iconLarge": "fredUnits/67Large",
-      "iconSmall": "fredUnits/67Small",
-      "map": "fredUnits/AVWBKNX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.9,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:boneDragon": {
-    "graphics": {
-      "animation": "fredUnits/CNDRGN",
-      "iconLarge": "fredUnits/68Large",
-      "iconSmall": "fredUnits/68Small",
-      "map": "fredUnits/AVWBONE0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.75,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:ghostDragon": {
-    "graphics": {
-      "animation": "fredUnits/CHDRGN",
-      "iconLarge": "fredUnits/69Large",
-      "iconSmall": "fredUnits/69Small",
-      "map": "fredUnits/AVWBONX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.75,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:troglodyte": {
-    "graphics": {
-      "animation": "fredUnits/CTROGL",
-      "iconLarge": "fredUnits/70Large",
-      "iconSmall": "fredUnits/70Small",
-      "map": "fredUnits/AVWTROG0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.8,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:infernalTroglodyte": {
-    "graphics": {
-      "animation": "fredUnits/CITROG",
-      "iconLarge": "fredUnits/71Large",
-      "iconSmall": "fredUnits/71Small",
-      "map": "fredUnits/AVWINFR",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.8,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:harpy": {
-    "graphics": {
-      "animation": "fredUnits/CHARPY",
-      "iconLarge": "fredUnits/72Large",
-      "iconSmall": "fredUnits/72Small",
-      "map": "fredMaps/AVWHARP0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.85,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:harpyHag": {
-    "graphics": {
-      "animation": "fredUnits/CHARPH",
-      "iconLarge": "fredUnits/73Large",
-      "iconSmall": "fredUnits/73Small",
-      "map": "fredUnits/AVWHARX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.85,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:beholder": {
-    "graphics": {
-      "animation": "fredUnits/CBEHOL",
-      "iconLarge": "fredUnits/74Large",
-      "iconSmall": "fredUnits/74Small",
-      "map": "fredMaps/AVWBEHL0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:evilEye": {
-    "graphics": {
-      "animation": "fredUnits/CEVEYE",
-      "iconLarge": "fredUnits/75Large",
-      "iconSmall": "fredUnits/75Small",
-      "map": "fredUnits/AVWBEHX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:medusa": {
-    "graphics": {
-      "animation": "fredUnits/CMEDUS",
-      "iconLarge": "fredUnits/76Large",
-      "iconSmall": "fredUnits/76Small",
-      "map": "fredMaps/AVWMEDS",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:medusaQueen": {
-    "graphics": {
-      "animation": "fredUnits/CMEDUQ",
-      "iconLarge": "fredUnits/77Large",
-      "iconSmall": "fredUnits/77Small",
-      "map": "fredUnits/AVWMEDX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:minotaur": {
-    "graphics": {
-      "animation": "fredUnits/CMINOT",
-      "iconLarge": "fredUnits/78Large",
-      "iconSmall": "fredUnits/78Small",
-      "map": "fredMaps/AVWMINO",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.05,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:minotaurKing": {
-    "graphics": {
-      "animation": "fredUnits/CMINOK",
-      "iconLarge": "fredUnits/79Large",
-      "iconSmall": "fredUnits/79Small",
-      "map": "fredUnits/AVWMINX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.05,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:manticore": {
-    "graphics": {
-      "animation": "fredUnits/CMCORE",
-      "iconLarge": "fredUnits/80Large",
-      "iconSmall": "fredUnits/80Small",
-      "map": "fredMaps/AVWMANT0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.8,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:scorpicore": {
-    "graphics": {
-      "animation": "fredUnits/CCMCOR",
-      "iconLarge": "fredUnits/81Large",
-      "iconSmall": "fredUnits/81Small",
-      "map": "fredUnits/AVWMANX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.8,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:redDragon": {
-    "graphics": {
-      "animation": "fredUnits/CRDRGN",
-      "iconLarge": "fredUnits/82Large",
-      "iconSmall": "fredUnits/82Small",
-      "map": "fredMaps/AVWRDRG",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:blackDragon": {
-    "graphics": {
-      "animation": "fredUnits/CBDRGN",
-      "iconLarge": "fredUnits/83Large",
-      "iconSmall": "fredUnits/83Small",
-      "map": "fredUnits/AVWDDRX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:goblin": {
-    "graphics": {
-      "animation": "fredUnits/CGOBLI",
-      "iconLarge": "fredUnits/84Large",
-      "iconSmall": "fredUnits/84Small",
-      "map": "fredUnits/AVWGOBL0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.21,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:hobgoblin": {
-    "graphics": {
-      "animation": "fredUnits/CHGOBL",
-      "iconLarge": "fredUnits/85Large",
-      "iconSmall": "fredUnits/85Small",
-      "map": "fredUnits/AVWGOBX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.24,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:goblinWolfRider": {
-    "graphics": {
-      "animation": "fredUnits/CBWLFR",
-      "iconLarge": "fredUnits/86Large",
-      "iconSmall": "fredUnits/86Small",
-      "map": "fredMaps/AVWWOLF0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.93,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:hobgoblinWolfRider": {
-    "graphics": {
-      "animation": "fredUnits/CUWLFR",
-      "iconLarge": "fredUnits/87Large",
-      "iconSmall": "fredUnits/87Small",
-      "map": "fredUnits/AVWWOLX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.93,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:orc": {
-    "graphics": {
-      "animation": "fredUnits/CORC",
-      "iconLarge": "fredUnits/88Large",
-      "iconSmall": "fredUnits/88Small",
-      "map": "fredMaps/AVWORC0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:orcChieftain": {
-    "graphics": {
-      "animation": "fredUnits/CORCCH",
-      "iconLarge": "fredUnits/89Large",
-      "iconSmall": "fredUnits/89Small",
-      "map": "fredUnits/AVWORCX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:ogre": {
-    "graphics": {
-      "animation": "fredUnits/COGRE",
-      "iconLarge": "fredUnits/90Large",
-      "iconSmall": "fredUnits/90Small",
-      "map": "fredMaps/AVWOGRE0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.28,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:ogreMage": {
-    "graphics": {
-      "animation": "fredUnits/COGMAG",
-      "iconLarge": "fredUnits/91Large",
-      "iconSmall": "fredUnits/91Small",
-      "map": "fredUnits/AVWOGRX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.28,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:roc": {
-    "graphics": {
-      "animation": "fredUnits/CROC",
-      "iconLarge": "fredUnits/92Large",
-      "iconSmall": "fredUnits/92Small",
-      "map": "fredMaps/AVWROC0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:thunderbird": {
-    "graphics": {
-      "animation": "fredUnits/CTBIRD",
-      "iconLarge": "fredUnits/93Large",
-      "iconSmall": "fredUnits/93Small",
-      "map": "fredUnits/AVWROCX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:cyclop": {
-    "graphics": {
-      "animation": "fredUnits/CCYCLR",
-      "iconLarge": "fredUnits/94Large",
-      "iconSmall": "fredUnits/94Small",
-      "map": "fredMaps/AVWCYCL0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:cyclopKing": {
-    "graphics": {
-      "animation": "fredUnits/CCYCLLOR",
-      "iconLarge": "fredUnits/95Large",
-      "iconSmall": "fredUnits/95Small",
-      "map": "fredMaps/AVWCYCX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:behemoth": {
-    "graphics": {
-      "animation": "fredUnits/CYBEHE",
-      "iconLarge": "fredUnits/96Large",
-      "iconSmall": "fredUnits/96Small",
-      "map": "fredMaps/AVWBHMT0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.17,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:ancientBehemoth": {
-    "graphics": {
-      "animation": "fredUnits/CABEHE",
-      "iconLarge": "fredUnits/97Large",
-      "iconSmall": "fredUnits/97Small",
-      "map": "fredUnits/AVWBHMX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.17,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:gnoll": {
-    "graphics": {
-      "animation": "fredUnits/CGNOLL",
-      "iconLarge": "fredUnits/98Large",
-      "iconSmall": "fredUnits/98Small",
-      "map": "fredMaps/AVWGNLL0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:gnollMarauder": {
-    "graphics": {
-      "animation": "fredUnits/CGNOLM",
-      "iconLarge": "fredUnits/99Large",
-      "iconSmall": "fredUnits/99Small",
-      "map": "fredMaps/AVWGNLX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:lizardman": {
-    "graphics": {
-      "animation": "fredUnits/CPLIZA",
-      "iconLarge": "fredUnits/100Large",
-      "iconSmall": "fredUnits/100Small",
-      "map": "fredMaps/AVWLIZR",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.9,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:lizardWarrior": {
-    "graphics": {
-      "animation": "fredUnits/CALIZA",
-      "iconLarge": "fredUnits/101Large",
-      "iconSmall": "fredUnits/101Small",
-      "map": "fredMaps/AVWLIZX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.9,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:gorgon": {
-    "graphics": {
-      "animation": "fredUnits/CCGORG",
-      "iconLarge": "fredUnits/102Large",
-      "iconSmall": "fredUnits/102Small",
-      "map": "fredMaps/AVWGORG",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Coatl",
-      "plural": "Coatls"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 525
-    },
-    "fightValue": 890,
-    "aiValue": 890,
-    "growth": 3,
-    "horde": 0,
-    "hitPoints": 70,
-    "speed": 6,
-    "attack": 10,
-    "defense": 14,
-    "damage": {
-      "min": 12,
-      "max": 16
-    },
-    "abilities": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "core:mightyGorgon": {
-    "graphics": {
-      "animation": "fredUnits/CBGOG",
-      "iconLarge": "fredUnits/103Large",
-      "iconSmall": "fredUnits/103Small",
-      "map": "fredUnits/AVWGORX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Quetzalcoatl",
-      "plural": "Quetzalcoatls"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 600
-    },
-    "fightValue": 1028,
-    "aiValue": 1028,
-    "growth": 3,
-    "horde": 0,
-    "hitPoints": 70,
-    "speed": 7,
-    "attack": 11,
-    "defense": 16,
-    "damage": {
-      "min": 12,
-      "max": 16
-    },
-    "abilities": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "core:serpentFly": {
-    "graphics": {
-      "animation": "fredUnits/CDRFLY",
-      "iconLarge": "fredUnits/104Large",
-      "iconSmall": "fredUnits/104Small",
-      "map": "fredMaps/AVWDFLY",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.77,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:fireDragonFly": {
-    "graphics": {
-      "animation": "fredUnits/CDRFIR",
-      "iconLarge": "fredUnits/105Large",
-      "iconSmall": "fredUnits/105Small",
-      "map": "fredMaps/AVWDFIR",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.77,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:basilisk": {
-    "graphics": {
-      "animation": "fredUnits/CBASIL",
-      "iconLarge": "fredUnits/106Large",
-      "iconSmall": "fredUnits/106Small",
-      "map": "fredMaps/AVWBASL",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:greaterBasilisk": {
-    "graphics": {
-      "animation": "fredUnits/CGBASI",
-      "iconLarge": "fredUnits/107Large",
-      "iconSmall": "fredUnits/107Small",
-      "map": "fredMaps/AVWGBAS",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:wyvern": {
-    "graphics": {
-      "animation": "fredUnits/CWYVER",
-      "iconLarge": "fredUnits/108Large",
-      "iconSmall": "fredUnits/108Small",
-      "map": "fredMaps/AVWWYVR",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.67,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:wyvernMonarch": {
-    "graphics": {
-      "animation": "fredUnits/CWYVMN",
-      "iconLarge": "fredUnits/109Large",
-      "iconSmall": "fredUnits/109Small",
-      "map": "fredUnits/AVWWYVX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.67,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:hydra": {
-    "graphics": {
-      "animation": "fredUnits/CHYDRA",
-      "iconLarge": "fredUnits/110Large",
-      "iconSmall": "fredUnits/110Small",
-      "map": "fredMaps/AVWHYDR",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:chaosHydra": {
-    "graphics": {
-      "animation": "fredUnits/CCHYDR",
-      "iconLarge": "fredUnits/111Large",
-      "iconSmall": "fredUnits/111Small",
-      "map": "fredUnits/AVWHYDX0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:airElemental": {
-    "graphics": {
-      "animation": "fredUnits/CAELEM",
-      "iconLarge": "fredUnits/112Large",
-      "iconSmall": "fredUnits/112Small",
-      "map": "fredUnits/AVWELMA0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:earthElemental": {
-    "graphics": {
-      "animation": "fredUnits/CEELEM",
-      "iconLarge": "fredUnits/113Large",
-      "iconSmall": "fredUnits/113Small",
-      "map": "fredUnits/AVWELME0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:fireElemental": {
-    "graphics": {
-      "animation": "fredUnits/CFELEM",
-      "iconLarge": "fredUnits/114Large",
-      "iconSmall": "fredUnits/114Small",
-      "map": "fredUnits/AVWELMF0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:waterElemental": {
-    "graphics": {
-      "animation": "fredUnits/CWELEM",
-      "iconLarge": "fredUnits/115Large",
-      "iconSmall": "fredUnits/115Small",
-      "map": "fredUnits/AVWELMW0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.87,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:goldGolem": {
-    "graphics": {
-      "animation": "fredUnits/CGGOLE",
-      "iconLarge": "fredUnits/116Large",
-      "iconSmall": "fredUnits/116Small",
-      "map": "fredMaps/AVWGLMG0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.2,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:diamondGolem": {
-    "graphics": {
-      "animation": "fredUnits/CDGOLE",
-      "iconLarge": "fredUnits/117Large",
-      "iconSmall": "fredUnits/117Small",
-      "map": "fredUnits/AVWGLMD0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.27,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:pixie": {
-    "graphics": {
-      "animation": "FMONSZ05",
-      "iconLarge": "fredUnits/118Large",
-      "iconSmall": "fredUnits/118Small",
-      "map": "FMONS005",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:sprite": {
-    "graphics": {
-      "animation": "fredUnits/CSPRITE",
-      "iconLarge": "fredUnits/119Large",
-      "iconSmall": "fredUnits/119Small",
-      "map": "fredUnits/AVWSPRIT",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:psychicElemental": {
-    "graphics": {
-      "animation": "fredUnits/CPSYEL",
-      "iconLarge": "fredUnits/120Large",
-      "iconSmall": "fredUnits/120Small",
-      "map": "fredUnits/AVWPSYE",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:magicElemental": {
-    "graphics": {
-      "animation": "fredUnits/CMAGEL",
-      "iconLarge": "fredUnits/121Large",
-      "iconSmall": "fredUnits/121Small",
-      "map": "fredUnits/AVWMAGEL",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:iceElemental": {
-    "graphics": {
-      "animation": "fredUnits/CICEE",
-      "iconLarge": "fredUnits/123Large",
-      "iconSmall": "fredUnits/123Small",
-      "map": "fredUnits/AVWICEE",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:magmaElemental": {
-    "graphics": {
-      "animation": "fredUnits/CSTONE",
-      "iconLarge": "fredUnits/125Large",
-      "iconSmall": "fredUnits/125Small",
-      "map": "fredUnits/AVWSTONE",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.77,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:stormElemental": {
-    "graphics": {
-      "animation": "fredUnits/CSTORM",
-      "iconLarge": "fredUnits/127Large",
-      "iconSmall": "fredUnits/127Small",
-      "map": "fredUnits/AVWSTORM",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:energyElemental": {
-    "graphics": {
-      "animation": "fredUnits/CNRG",
-      "iconLarge": "fredUnits/129Large",
-      "iconSmall": "fredUnits/129Small",
-      "map": "fredUnits/AVWNRG",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.67,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:firebird": {
-    "graphics": {
-      "animation": "fredUnits/CFBIRD",
-      "iconLarge": "fredUnits/130Large",
-      "iconSmall": "fredUnits/130Small",
-      "map": "fredUnits/AVWFBIRD",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:phoenix": {
-    "graphics": {
-      "animation": "fredUnits/CPHX",
-      "iconLarge": "fredUnits/131Large",
-      "iconSmall": "fredUnits/131Small",
-      "map": "fredUnits/AVWPHX",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Phoenix",
-      "plural": "Phoenixes"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 1,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 2000
-    },
-    "fightValue": 4929,
-    "aiValue": 6721,
-    "growth": 2,
-    "horde": 0,
-    "hitPoints": 200,
-    "speed": 21,
-    "attack": 21,
-    "defense": 18,
-    "damage": {
-      "min": 30,
-      "max": 40
-    },
-    "abilities": {
-      "fred0HATE": {
-        "type": "HATE",
-        "subtype": "azureDragon",
-        "val": 20
-      }
-    }
-  },
-  "core:azureDragon": {
-    "graphics": {
-      "animation": "fredUnits/CADRGN",
-      "iconLarge": "fredUnits/132Large",
-      "iconSmall": "fredUnits/132Small",
-      "map": "fredMaps/AVWAZURE",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Frost Dragon",
-      "plural": "Frost Dragons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 20,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 30000
-    },
-    "fightValue": 56315,
-    "aiValue": 78845,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 1000,
-    "speed": 19,
-    "attack": 50,
-    "defense": 50,
-    "damage": {
-      "min": 70,
-      "max": 80
-    },
-    "abilities": {
-      "fred0HATE": {
-        "type": "HATE",
-        "subtype": "phoenix",
-        "val": 20
-      },
-      "fred1ENEMY_DEFENCE_REDUCTION": {
-        "type": "ENEMY_DEFENCE_REDUCTION",
-        "val": 1
-      },
-      "fred2SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "iceBolt",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      },
-      "fred3SPELL_IMMUNITY": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "iceBolt"
-      },
-      "fred4SPELL_IMMUNITY": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "frostRing"
-      }
-    }
-  },
-  "core:crystalDragon": {
-    "graphics": {
-      "animation": "fredUnits/CCDRGN",
-      "iconLarge": "fredUnits/133Large",
-      "iconSmall": "fredUnits/133Small",
-      "map": "fredMaps/AVWCDRG",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.1,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Crystal Dragon",
-      "plural": "Crystal Dragons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 10,
-      "gems": 0,
-      "gold": 20000
-    },
-    "fightValue": 30260,
-    "aiValue": 39338,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 800,
-    "speed": 16,
-    "attack": 40,
-    "defense": 40,
-    "damage": {
-      "min": 60,
-      "max": 75
-    }
-  },
-  "core:fairieDragon": {
-    "graphics": {
-      "animation": "fredUnits/CFDRGN",
-      "iconLarge": "fredUnits/134Large",
-      "iconSmall": "fredUnits/134Small",
-      "map": "fredMaps/AVWFDRG",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Will 'O Wisp",
-      "plural": "Will 'O Wisps"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 8,
-      "gold": 10000
-    },
-    "fightValue": 16317,
-    "aiValue": 19580,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 500,
-    "speed": 15,
-    "attack": 20,
-    "defense": 20,
-    "damage": {
-      "min": 20,
-      "max": 30
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      },
-      "fred1MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred2MAGIC_MIRROR": {
-        "type": "MAGIC_MIRROR",
-        "val": 20
-      },
-      "fred3SPELL_DAMAGE_REDUCTION": {
-        "type": "SPELL_DAMAGE_REDUCTION",
-        "subtype": "any",
-        "val": 100
-      }
-    }
-  },
-  "core:rustDragon": {
-    "graphics": {
-      "animation": "FMONSZ08",
-      "iconLarge": "fredUnits/135Large",
-      "iconSmall": "fredUnits/135Small",
-      "map": "FMONS008",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Acid Dragon",
-      "plural": "Acid Dragons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 14,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 25000
-    },
-    "fightValue": 55000,
-    "aiValue": 77000,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 1000,
-    "speed": 18,
-    "attack": 45,
-    "defense": 45,
-    "damage": {
-      "min": 65,
-      "max": 75
-    }
-  },
-  "core:enchanter": {
-    "graphics": {
-      "animation": "fredUnits/CENCH",
-      "iconLarge": "fredUnits/136Large",
-      "iconSmall": "fredUnits/136Small",
-      "map": "fredUnits/AVWENCH",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Leprechaun",
-      "plural": "Leprechauns"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 40
-    },
-    "fightValue": 60,
-    "aiValue": 75,
-    "growth": 15,
-    "horde": 0,
-    "hitPoints": 5,
-    "speed": 5,
-    "attack": 4,
-    "defense": 2,
-    "damage": {
-      "min": 1,
-      "max": 3
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0MAGIC_RESISTANCE": {
-        "type": "MAGIC_RESISTANCE",
-        "val": 100
-      },
-      "fred1SPELL_RESISTANCE_AURA": {
-        "type": "SPELL_RESISTANCE_AURA",
-        "val": 20
-      },
-      "fred2BATTLE_EVENT_TRIGGER": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "addInfo": {
-          "spell": "fortune",
-          "massive": true
-        },
-        "subtype": "enchanted",
-        "val": 3
-      },
-      "fred3SPELL_DAMAGE_REDUCTION": {
-        "type": "SPELL_DAMAGE_REDUCTION",
-        "subtype": "any",
-        "val": 100
-      }
-    }
-  },
-  "core:sharpshooter": {
-    "graphics": {
-      "animation": "fredUnits/CSHARP",
-      "iconLarge": "fredUnits/137Large",
-      "iconSmall": "fredUnits/137Small",
-      "map": "fredMaps/AVWSHARP",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/PIRTATTK.wav",
-      "defend": "fredUnits/PIRTDFND.wav",
-      "killed": "fredUnits/PIRTKILL.wav",
-      "move": "fredUnits/PIRTMOVE.wav",
-      "shoot": "fredUnits/PIRTSHOT.wav",
-      "wince": "fredUnits/PIRTWNCE.wav"
-    },
-    "name": {
-      "singular": "Pirate",
-      "plural": "Pirates"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 400
-    },
-    "fightValue": 415,
-    "aiValue": 585,
-    "growth": 7,
-    "horde": 0,
-    "hitPoints": 15,
-    "speed": 7,
-    "attack": 10,
-    "defense": 8,
-    "damage": {
-      "min": 10,
-      "max": 10
-    },
-    "shots": 16,
-    "abilities": {
-      "fred0FREE_SHOOTING": {
-        "type": "FREE_SHOOTING"
-      },
-      "fred1NO_MELEE_PENALTY": {
-        "type": "NO_MELEE_PENALTY"
-      }
-    }
-  },
-  "core:halfling": {
-    "graphics": {
-      "animation": "fredUnits/CHALF",
-      "iconLarge": "fredUnits/138Large",
-      "iconSmall": "fredUnits/138Small",
-      "map": "fredMaps/AVWHALF",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    }
-  },
-  "core:peasant": {
-    "graphics": {
-      "animation": "fredUnits/CPEAS",
-      "iconLarge": "fredUnits/139Large",
-      "iconSmall": "fredUnits/139Small",
-      "map": "fredMaps/AVWPEAS",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Sea Dog",
-      "plural": "Sea Dogs"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 400
-    },
-    "fightValue": 588,
-    "aiValue": 588,
-    "growth": 9,
-    "horde": 0,
-    "hitPoints": 15,
-    "speed": 6,
-    "attack": 7,
-    "defense": 5,
-    "damage": {
-      "min": 7,
-      "max": 10
-    },
-    "shots": 0,
-    "abilities#override": {}
-  },
-  "core:boar": {
-    "graphics": {
-      "animation": "fredUnits/CBOAR",
-      "iconLarge": "fredUnits/140Large",
-      "iconSmall": "fredUnits/140Small",
-      "map": "fredUnits/AVWBOAR",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Sea Serpent",
-      "plural": "Sea Serpents"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 20000
-    },
-    "fightValue": 30260,
-    "aiValue": 39338,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 800,
-    "speed": 16,
-    "attack": 40,
-    "defense": 40,
-    "damage": {
-      "min": 60,
-      "max": 75
-    },
-    "abilities": {
-      "fred0HATE": {
-        "type": "HATE",
-        "subtype": "troll",
-        "val": 20
-      },
-      "fred1HATE": {
-        "type": "HATE",
-        "subtype": "wake-of-gods.creatures:santaGremlin",
-        "val": 20
-      }
-    }
-  },
-  "core:mummy": {
-    "graphics": {
-      "animation": "fredUnits/CMUMMY",
-      "iconLarge": "fredUnits/141Large",
-      "iconSmall": "fredUnits/141Small",
-      "map": "fredMaps/AVWMUMY",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Hunting Horror",
-      "plural": "Hunting Horrors"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 1,
-      "gems": 0,
-      "gold": 2800
-    },
-    "fightValue": 3654,
-    "aiValue": 4872,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 180,
-    "speed": 18,
-    "attack": 18,
-    "defense": 18,
-    "damage": {
-      "min": 40,
-      "max": 50
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      },
-      "fred1MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred2FEARFUL": {
-        "type": "FEARFUL",
-        "propagator": "BATTLE_WIDE",
-        "propagationUpdater": "BONUS_OWNER_UPDATER",
-        "limiters": [
-          "OPPOSITE_SIDE"
-        ],
-        "val": 10
-      },
-      "fred3FEARFUL": {
-        "type": "FEARFUL",
-        "valueType": "AT_MOST",
-        "val": 0
-      },
-      "fred4SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "curse",
-        "val": 100
-      }
-    }
-  },
-  "core:nomad": {
-    "graphics": {
-      "animation": "FMONSZ01",
-      "iconLarge": "fredUnits/142Large",
-      "iconSmall": "fredUnits/142Small",
-      "map": "FMONS001",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Scorpius",
-      "plural": "Scorpiae"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 1500
-    },
-    "fightValue": 2050,
-    "aiValue": 2400,
-    "growth": 7,
-    "horde": 0,
-    "hitPoints": 110,
-    "speed": 9,
-    "attack": 18,
-    "defense": 16,
-    "damage": {
-      "min": 20,
-      "max": 24
-    },
-    "abilities": {
-      "fred0SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "poison",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      },
-      "fred1SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "paralyze",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      }
-    }
-  },
-  "core:rogue": {
-    "graphics": {
-      "animation": "FMONSZ10",
-      "iconLarge": "fredUnits/143Large",
-      "iconSmall": "fredUnits/143Small",
-      "map": "FMONS015",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Rogue",
-      "plural": "Rogues"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 100
-    },
-    "fightValue": 135,
-    "aiValue": 135,
-    "growth": 8,
-    "horde": 0,
-    "hitPoints": 10,
-    "speed": 6,
-    "attack": 8,
-    "defense": 3,
-    "damage": {
-      "min": 2,
-      "max": 4
-    }
-  },
-  "core:troll": {
-    "graphics": {
-      "animation": "FMONSZ12",
-      "iconLarge": "fredUnits/144Large",
-      "iconSmall": "fredUnits/144Small",
-      "map": "FMONS018",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Deep One",
-      "plural": "Deep Ones"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 600
-    },
-    "fightValue": 1028,
-    "aiValue": 1028,
-    "growth": 3,
-    "horde": 0,
-    "hitPoints": 70,
-    "speed": 6,
-    "attack": 11,
-    "defense": 16,
-    "damage": {
-      "min": 12,
-      "max": 16
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred1HATE": {
-        "type": "HATE",
-        "subtype": "boar",
-        "val": 50
-      }
-    }
-  },
-  "wake-of-gods.level8units:supremeArchangel": {
-    "graphics": {
-      "animation": "creatures/supremeArchangel/zm150z",
-      "iconLarge": "fredUnits/150Large",
-      "iconSmall": "fredUnits/150Small",
-      "map": "creatures/supremeArchangel/zmm150z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.82,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Supreme Archangel",
-      "plural": "Supreme Archangels"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 4,
-      "gold": 10000
-    },
-    "fightValue": 18250,
-    "aiValue": 26300,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 500,
-    "speed": 18,
-    "attack": 40,
-    "defense": 40,
-    "damage": {
-      "min": 75,
-      "max": 75
-    }
-  },
-  "wake-of-gods.level8units:diamondDragon": {
-    "graphics": {
-      "animation": "FMONSZ09",
-      "iconLarge": "fredUnits/151Large",
-      "iconSmall": "fredUnits/151Small",
-      "map": "FMONS009",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.1,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/DDRAATTK.wav",
-      "defend": "fredUnits/DDRADFND.wav",
-      "killed": "fredUnits/DDRAKILL.wav",
-      "move": "fredUnits/DDRAMOVE.wav",
-      "wince": "fredUnits/DDRAWNCE.wav"
-    },
-    "name": {
-      "singular": "Diamond Dragon",
-      "plural": "Diamond Dragons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 10,
-      "gold": 25000
-    },
-    "fightValue": 40000,
-    "aiValue": 25500,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 900,
-    "speed": 16,
-    "attack": 43,
-    "defense": 50,
-    "damage": {
-      "min": 70,
-      "max": 75
-    },
-    "abilities": {
-      "flying": null,
-      "fireBreath": null
-    }
-  },
-  "wake-of-gods.level8units:lordOfThunder": {
-    "graphics": {
-      "animation": "creatures/lordOfThunder/zm152z",
-      "iconLarge": "fredUnits/152Large",
-      "iconSmall": "fredUnits/152Small",
-      "map": "creatures/lordOfThunder/zmm152z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.38,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Lord of Thunder",
-      "plural": "Lords of Thunder"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 3,
-      "gold": 10000
-    },
-    "fightValue": 15000,
-    "aiValue": 22500,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 600,
-    "speed": 12,
-    "attack": 32,
-    "defense": 32,
-    "damage": {
-      "min": 60,
-      "max": 75
-    }
-  },
-  "wake-of-gods.level8units:hellBaron": {
-    "graphics": {
-      "animation": "fredUnits/ZM153Z",
-      "iconLarge": "fredUnits/153Large",
-      "iconSmall": "fredUnits/153Small",
-      "map": "creatures/hellBaron/zmm153z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Hell Baron",
-      "plural": "Hell Barons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 3,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 9000
-    },
-    "fightValue": 19250,
-    "aiValue": 25700,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 400,
-    "speed": 17,
-    "attack": 35,
-    "defense": 37,
-    "damage": {
-      "min": 45,
-      "max": 60
-    }
-  },
-  "wake-of-gods.level8units:bloodDragon": {
-    "graphics": {
-      "animation": "fredUnits/ZM154Z",
-      "iconLarge": "fredUnits/154Large",
-      "iconSmall": "fredUnits/154Small",
-      "map": "fredMaps/ZMM154Z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.75,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Blood Dragon",
-      "plural": "Blood Dragons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 2,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 6000
-    },
-    "fightValue": 12000,
-    "aiValue": 15000,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 400,
-    "speed": 14,
-    "attack": 25,
-    "defense": 23,
-    "damage": {
-      "min": 38,
-      "max": 75
-    }
-  },
-  "wake-of-gods.level8units:darknessDragon": {
-    "graphics": {
-      "animation": "FMONSZ11",
-      "iconLarge": "fredUnits/155Large",
-      "iconSmall": "fredUnits/155Small",
-      "map": "FMONS016",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.6,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Shadow Dragon",
-      "plural": "Shadow Dragons"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 3,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 8000
-    },
-    "fightValue": 20000,
-    "aiValue": 26000,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 600,
-    "speed": 15,
-    "attack": 33,
-    "defense": 33,
-    "damage": {
-      "min": 60,
-      "max": 75
-    }
-  },
-  "wake-of-gods.level8units:ghostBehemoth": {
-    "graphics": {
-      "animation": "fredUnits/ZM156Z",
-      "iconLarge": "fredUnits/156Large",
-      "iconSmall": "fredUnits/156Small",
-      "map": "fredUnits/ZMM156Z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.17,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Ghost Behemoth",
-      "plural": "Ghost Behemoths"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 2,
-      "gems": 0,
-      "gold": 6000
-    },
-    "fightValue": 16250,
-    "aiValue": 18250,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 600,
-    "speed": 9,
-    "attack": 40,
-    "defense": 40,
-    "damage": {
-      "min": 45,
-      "max": 75
-    }
-  },
-  "wake-of-gods.level8units:hellHydra": {
-    "graphics": {
-      "animation": "creatures/hellHydra/zm157z",
-      "iconLarge": "fredUnits/157Large",
-      "iconSmall": "fredUnits/157Small",
-      "map": "creatures/hellHydra/zmm157z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Hell Hydra",
-      "plural": "Hell Hydras"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 2,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 7000
-    },
-    "fightValue": 15750,
-    "aiValue": 17750,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 500,
-    "speed": 10,
-    "attack": 25,
-    "defense": 27,
-    "damage": {
-      "min": 38,
-      "max": 68
-    }
-  },
-  "wake-of-gods.level8units:sacredPhoenix": {
-    "graphics": {
-      "animation": "creatures/sacredPhoenix/zm158z",
-      "iconLarge": "fredUnits/158Large",
-      "iconSmall": "fredUnits/158Small",
-      "map": "creatures/sacredPhoenix/zmm158z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Sacred Phoenix",
-      "plural": "Sacred Phoenixes"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 3,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 5000
-    },
-    "fightValue": 17750,
-    "aiValue": 23000,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 400,
-    "speed": 21,
-    "attack": 28,
-    "defense": 28,
-    "damage": {
-      "min": 45,
-      "max": 60
-    }
-  },
-  "wake-of-gods.creatures:ghost": {
-    "graphics": {
-      "animation": "fredUnits/ZM159G",
-      "iconLarge": "fredUnits/159Large",
-      "iconSmall": "fredUnits/159Small",
-      "map": "fredMaps/Z358O8",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/GHSTATTK.wav",
-      "defend": "fredUnits/GHSTDFND.wav",
-      "killed": "fredUnits/GHSTKILL.wav",
-      "move": "fredUnits/GHSTMOVE.wav",
-      "wince": "fredUnits/GHSTWNCE.wav"
-    },
-    "name": {
-      "singular": "Ghost",
-      "plural": "Ghosts"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 40
-    },
-    "fightValue": 60,
-    "aiValue": 75,
-    "growth": 15,
-    "horde": 0,
-    "hitPoints": 4,
-    "speed": 5,
-    "attack": 4,
-    "defense": 2,
-    "damage": {
-      "min": 1,
-      "max": 3
-    }
-  },
-  "wake-of-gods.messengersandemissaries:emissaryOfWar": {
-    "graphics": {
-      "animation": "fredUnits/ZM160G",
-      "iconLarge": "fredUnits/160Large",
-      "iconSmall": "fredUnits/160Small",
-      "map": "fredUnits/ZMM160G",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 2.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Emissary of War",
-      "plural": "Emissaries of War"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 30000
-    },
-    "fightValue": 10,
-    "aiValue": 20000,
-    "growth": 15,
-    "horde": 0,
-    "hitPoints": 2000,
-    "speed": 4,
-    "attack": 0,
-    "defense": 10,
-    "damage": {
-      "min": 0,
-      "max": 0
-    }
-  },
-  "wake-of-gods.messengersandemissaries:emissaryOfPeace": {
-    "graphics": {
-      "animation": "fredUnits/ZM161G",
-      "iconLarge": "fredUnits/161Large",
-      "iconSmall": "fredUnits/161Small",
-      "map": "fredUnits/ZMM161G",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 2.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Emissary of Peace",
-      "plural": "Emissaries of Peace"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 30000
-    },
-    "fightValue": 10,
-    "aiValue": 20000,
-    "growth": 15,
-    "horde": 0,
-    "hitPoints": 2000,
-    "speed": 4,
-    "attack": 0,
-    "defense": 10,
-    "damage": {
-      "min": 0,
-      "max": 0
-    }
-  },
-  "wake-of-gods.messengersandemissaries:emissaryOfMana": {
-    "graphics": {
-      "animation": "fredUnits/ZM162G",
-      "iconLarge": "fredUnits/162Large",
-      "iconSmall": "fredUnits/162Small",
-      "map": "fredUnits/ZMM162G",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 2.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Emissary of Mana",
-      "plural": "Emissaries of Mana"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 30000
-    },
-    "fightValue": 10,
-    "aiValue": 20000,
-    "growth": 15,
-    "horde": 0,
-    "hitPoints": 2000,
-    "speed": 4,
-    "attack": 0,
-    "defense": 10,
-    "damage": {
-      "min": 0,
-      "max": 0
-    }
-  },
-  "wake-of-gods.messengersandemissaries:emissaryOfLore": {
-    "graphics": {
-      "animation": "fredUnits/ZM163G",
-      "iconLarge": "fredUnits/163Large",
-      "iconSmall": "fredUnits/163Small",
-      "map": "fredUnits/ZMM163G",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 2.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Emissary of Lore",
-      "plural": "Emissaries of Lore"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 30000
-    },
-    "fightValue": 10,
-    "aiValue": 20000,
-    "growth": 15,
-    "horde": 0,
-    "hitPoints": 2000,
-    "speed": 4,
-    "attack": 0,
-    "defense": 10,
-    "damage": {
-      "min": 0,
-      "max": 0
-    }
-  },
-  "wake-of-gods.messengersandemissaries:fireMessenger": {
-    "graphics": {
-      "animation": "fredUnits/CFELEM",
-      "iconLarge": "fredUnits/164Large",
-      "iconSmall": "fredUnits/114Small",
-      "map": "fredUnits/AVWELMF0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/FIRMATTK.wav",
-      "defend": "fredUnits/FIRMDFND.wav",
-      "killed": "fredUnits/FIRMKILL.wav",
-      "move": "fredUnits/FIRMMOVE.wav",
-      "wince": "fredUnits/FIRMWNCE.wav"
-    },
-    "name": {
-      "singular": "Fire Messenger",
-      "plural": "Fire Messengers"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 750
-    },
-    "fightValue": 775,
-    "aiValue": 775,
-    "growth": 2,
-    "horde": 0,
-    "hitPoints": 70,
-    "speed": 5,
-    "attack": 14,
-    "defense": 12,
-    "damage": {
-      "min": 13,
-      "max": 18
-    },
-    "abilities": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "wake-of-gods.messengersandemissaries:earthMessenger": {
-    "graphics": {
-      "animation": "fredUnits/CEELEM",
-      "iconLarge": "fredUnits/165Large",
-      "iconSmall": "fredUnits/113Small",
-      "map": "fredUnits/AVWELME0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/EARMATTK.wav",
-      "defend": "fredUnits/EARMDFND.wav",
-      "killed": "fredUnits/EARMKILL.wav",
-      "move": "fredUnits/EARMMOVE.wav",
-      "wince": "fredUnits/EARMWNCE.wav"
-    },
-    "name": {
-      "singular": "Earth Messenger",
-      "plural": "Earth Messengers"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 750
-    },
-    "fightValue": 775,
-    "aiValue": 775,
-    "growth": 2,
-    "horde": 0,
-    "hitPoints": 70,
-    "speed": 5,
-    "attack": 13,
-    "defense": 14,
-    "damage": {
-      "min": 10,
-      "max": 14
-    }
-  },
-  "wake-of-gods.messengersandemissaries:airMessenger": {
-    "graphics": {
-      "animation": "fredUnits/CAELEM",
-      "iconLarge": "fredUnits/166Large",
-      "iconSmall": "fredUnits/112Small",
-      "map": "fredUnits/AVWELMA0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.5,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/AIRMATTK.wav",
-      "defend": "fredUnits/AIRMDFND.wav",
-      "killed": "fredUnits/AIRMKILL.wav",
-      "move": "fredUnits/AIRMMOVE.wav",
-      "wince": "fredUnits/AIRMWNCE.wav"
-    },
-    "name": {
-      "singular": "Air Messenger",
-      "plural": "Air Messengers"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 750
-    },
-    "fightValue": 775,
-    "aiValue": 775,
-    "growth": 2,
-    "horde": 0,
-    "hitPoints": 70,
-    "speed": 6,
-    "attack": 13,
-    "defense": 12,
-    "damage": {
-      "min": 10,
-      "max": 14
-    },
-    "abilities": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "wake-of-gods.messengersandemissaries:waterMessenger": {
-    "graphics": {
-      "animation": "fredUnits/CWELEM",
-      "iconLarge": "fredUnits/167Large",
-      "iconSmall": "fredUnits/115Small",
-      "map": "fredUnits/AVWELMW0",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 0.87,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/WATMATTK.wav",
-      "defend": "fredUnits/WATMDFND.wav",
-      "killed": "fredUnits/WATMKILL.wav",
-      "move": "fredUnits/WATMMOVE.wav",
-      "wince": "fredUnits/WATMWNCE.wav"
-    },
-    "name": {
-      "singular": "Water Messenger",
-      "plural": "Water Messengers"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 750
-    },
-    "fightValue": 775,
-    "aiValue": 775,
-    "growth": 2,
-    "horde": 0,
-    "hitPoints": 80,
-    "speed": 5,
-    "attack": 13,
-    "defense": 12,
-    "damage": {
-      "min": 10,
-      "max": 14
-    },
-    "doubleWide": true
-  },
-  "wake-of-gods.creatures:gorynych": {
-    "graphics": {
-      "animation": "fredUnits/ZM168DG",
-      "iconLarge": "fredUnits/168Large",
-      "iconSmall": "fredUnits/168Small",
-      "map": "fredMaps/ZMM168G",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.5,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/TROLATTK.wav",
-      "defend": "fredUnits/TROLDFND.wav",
-      "killed": "fredUnits/TROLKILL.wav",
-      "move": "fredUnits/TROLMOVE.wav",
-      "wince": "fredUnits/TROLWNCE.wav"
-    },
-    "name": {
-      "singular": "Demilich",
-      "plural": "Demiliches"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 13,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 20000
-    },
-    "fightValue": 40000,
-    "aiValue": 55000,
-    "growth": 1,
-    "horde": 1,
-    "hitPoints": 900,
-    "speed": 16,
-    "attack": 45,
-    "defense": 45,
-    "damage": {
-      "min": 50,
-      "max": 80
-    },
-    "shots": 0,
-    "doubleWide": false,
-    "abilities#override": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      },
-      "fred1MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred2UNDEAD": {
-        "type": "UNDEAD"
-      },
-      "fred3BLOCKS_RETALIATION": {
-        "type": "BLOCKS_RETALIATION"
-      },
-      "fred4FEARFUL": {
-        "type": "FEARFUL",
-        "propagator": "BATTLE_WIDE",
-        "propagationUpdater": "BONUS_OWNER_UPDATER",
-        "limiters": [
-          "OPPOSITE_SIDE"
-        ],
-        "val": 10
-      },
-      "fred5FEARFUL": {
-        "type": "FEARFUL",
-        "valueType": "AT_MOST",
-        "val": 0
-      },
-      "fred6CASTS": {
-        "type": "CASTS",
-        "val": 1
-      },
-      "fred7BATTLE_EVENT_TRIGGER": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "subtype": "rebirth",
-        "val": 20
-      },
-      "fred8SPELL_BEFORE_ATTACK": {
-        "type": "SPELL_BEFORE_ATTACK",
-        "subtype": "curse",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      },
-      "fred9SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "paralyze",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      }
-    }
-  },
-  "wake-of-gods.creatures:warZealot": {
-    "graphics": {
-      "animation": "fredUnits/ZM169ZL",
-      "iconLarge": "fredUnits/169Large",
-      "iconSmall": "fredUnits/169Small",
-      "map": "fredMaps/ZMM169Z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 2.0,
-        "attack": 2.5
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/SLUGATTK.wav",
-      "defend": "fredUnits/SLUGDFND.wav",
-      "killed": "fredUnits/SLUGKILL.wav",
-      "move": "fredUnits/SLUGMOVE.wav",
-      "wince": "fredUnits/SLUGWNCE.wav"
-    },
-    "name": {
-      "singular": "Tunnel Slug",
-      "plural": "Tunnel Slugs"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 13000
-    },
-    "fightValue": 20000,
-    "aiValue": 25000,
-    "growth": 4,
-    "horde": 0,
-    "hitPoints": 600,
-    "speed": 6,
-    "attack": 30,
-    "defense": 20,
-    "damage": {
-      "min": 10,
-      "max": 20
-    },
-    "shots": 0,
-    "doubleWide": true,
-    "abilities#override": {
-      "fred0MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred1NO_MORALE": {
-        "type": "NO_MORALE"
-      },
-      "fred2SPELL_IMMUNITY": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "blind"
-      },
-      "fred3SPELL_IMMUNITY": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "slow"
-      }
-    }
-  },
-  "wake-of-gods.creatures:arcticSharpshooter": {
-    "graphics": {
-      "animation": "fredUnits/ZM170SW",
-      "iconLarge": "fredUnits/170Large",
-      "iconSmall": "fredUnits/170Small",
-      "map": "fredUnits/ZMM170S",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/MERMATTK.wav",
-      "defend": "fredUnits/MERMDFND.wav",
-      "killed": "fredUnits/MERMKILL.wav",
-      "move": "fredUnits/MERMMOVE.wav",
-      "wince": "fredUnits/MERMWNCE.wav"
-    },
-    "name": {
-      "singular": "Mermaid",
-      "plural": "Mermaids"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 225
-    },
-    "fightValue": 195,
-    "aiValue": 331,
-    "growth": 7,
-    "horde": 0,
-    "hitPoints": 15,
-    "speed": 7,
-    "attack": 9,
-    "defense": 5,
-    "damage": {
-      "min": 3,
-      "max": 5
-    },
-    "shots": 0,
-    "doubleWide": true,
-    "abilities#override": {}
-  },
-  "wake-of-gods.creatures:lavaSharpshooter": {
-    "graphics": {
-      "animation": "fredUnits/ZM171SR",
-      "iconLarge": "fredUnits/171Large",
-      "iconSmall": "fredUnits/171Small",
-      "map": "fredUnits/ZMM171S",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.02,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/DRYDATTK.wav",
-      "defend": "fredUnits/DRYDDFND.wav",
-      "killed": "fredUnits/DRYDKILL.wav",
-      "move": "fredUnits/DRYDMOVE.wav",
-      "wince": "fredUnits/DRYDWNCE.wav"
-    },
-    "name": {
-      "singular": "Dryad",
-      "plural": "Dryads"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 225
-    },
-    "fightValue": 195,
-    "aiValue": 331,
-    "growth": 7,
-    "horde": 0,
-    "hitPoints": 15,
-    "speed": 7,
-    "attack": 9,
-    "defense": 5,
-    "damage": {
-      "min": 3,
-      "max": 5
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "wake-of-gods.creatures:nightmare": {
-    "graphics": {
-      "animation": "FMONSZ02",
-      "iconLarge": "fredUnits/172Large",
-      "iconSmall": "fredUnits/172Small",
-      "map": "FMONS002",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.2,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/ARACATTK.wav",
-      "defend": "fredUnits/ARACDFND.wav",
-      "killed": "fredUnits/ARACKILL.wav",
-      "move": "fredUnits/ARACMOVE.wav",
-      "wince": "fredUnits/ARACWNCE.wav"
-    },
-    "name": {
-      "singular": "Arachnid",
-      "plural": "Arachnids"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 1500
-    },
-    "fightValue": 2050,
-    "aiValue": 2400,
-    "growth": 7,
-    "horde": 0,
-    "hitPoints": 110,
-    "speed": 9,
-    "attack": 18,
-    "defense": 16,
-    "damage": {
-      "min": 20,
-      "max": 24
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred1SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "poison",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      },
-      "fred2SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "paralyze",
-        "val": 100,
-        "addInfo": [
-          2,
-          0
-        ]
-      }
-    }
-  },
-  "wake-of-gods.creatures:santaGremlin": {
-    "graphics": {
-      "animation": "fredUnits/ZM173M",
-      "iconLarge": "fredUnits/173Large",
-      "iconSmall": "fredUnits/173Small",
-      "map": "fredUnits/ZMM173M",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/CTHUATTK.wav",
-      "defend": "fredUnits/CTHUDFND.wav",
-      "killed": "fredUnits/CTHUKILL.wav",
-      "move": "fredUnits/CTHUMOVE.wav",
-      "wince": "fredUnits/CTHUWNCE.wav"
-    },
-    "name": {
-      "singular": "Cthulhi",
-      "plural": "Cthulhi"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 1500
-    },
-    "fightValue": 1200,
-    "aiValue": 1200,
-    "growth": 5,
-    "horde": 5,
-    "hitPoints": 150,
-    "speed": 7,
-    "attack": 13,
-    "defense": 13,
-    "damage": {
-      "min": 11,
-      "max": 15
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0MIND_IMMUNITY": {
-        "type": "MIND_IMMUNITY"
-      },
-      "fred1FLYING": {
-        "type": "FLYING"
-      },
-      "fred2BLOCKS_RETALIATION": {
-        "type": "BLOCKS_RETALIATION"
-      },
-      "fred3SPELL_AFTER_ATTACK": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "sorrow",
-        "val": 100,
-        "addInfo": [
-          1,
-          0
-        ]
-      },
-      "fred4HATE": {
-        "type": "HATE",
-        "subtype": "boar",
-        "val": 20
-      }
-    }
-  },
-  "wake-of-gods.creatures:sylvanCentaur": {
-    "graphics": {
-      "animation": "fredUnits/ZM192Z",
-      "iconLarge": "fredUnits/192Large",
-      "iconSmall": "fredUnits/192Small",
-      "map": "fredMaps/ZMM192Z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/ASSIATTK.wav",
-      "defend": "fredUnits/ASSIDFND.wav",
-      "killed": "fredUnits/ASSIKILL.wav",
-      "move": "fredUnits/ASSIMOVE.wav",
-      "wince": "fredUnits/ASSIWNCE.wav"
-    },
-    "name": {
-      "singular": "Ayssid",
-      "plural": "Ayssids"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 600
-    },
-    "fightValue": 790,
-    "aiValue": 1027,
-    "growth": 3,
-    "horde": 0,
-    "hitPoints": 60,
-    "speed": 9,
-    "attack": 10,
-    "defense": 8,
-    "damage": {
-      "min": 8,
-      "max": 16
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0FLYING": {
-        "type": "FLYING"
-      }
-    }
-  },
-  "wake-of-gods.creatures:wogSorceress": {
-    "graphics": {
-      "animation": "fredUnits/ZM193Z",
-      "iconLarge": "fredUnits/193Large",
-      "iconSmall": "fredUnits/193Small",
-      "map": "fredUnits/ZMM193Z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 2.0,
-        "attack": 1.5
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/SPUKATTK.wav",
-      "defend": "fredUnits/SPUKDFND.wav",
-      "killed": "fredUnits/SPUKKILL.wav",
-      "move": "fredUnits/SPUKMOVE.wav",
-      "wince": "fredUnits/SPUKWNCE.wav"
-    },
-    "name": {
-      "singular": "Yeti",
-      "plural": "Yeti"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 1500
-    },
-    "fightValue": 3162,
-    "aiValue": 3162,
-    "growth": 1,
-    "horde": 0,
-    "hitPoints": 160,
-    "speed": 6,
-    "attack": 17,
-    "defense": 17,
-    "damage": {
-      "min": 30,
-      "max": 50
-    },
-    "shots": 0,
-    "abilities#override": {
-      "fred0SPELL_IMMUNITY": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "iceBolt"
-      },
-      "fred1SPELL_IMMUNITY": {
-        "type": "SPELL_IMMUNITY",
-        "subtype": "frostRing"
-      },
-      "fred2NO_MELEE_PENALTY": {
-        "type": "NO_MELEE_PENALTY"
-      }
-    }
-  },
-  "wake-of-gods.creatures:werewolf": {
-    "graphics": {
-      "animation": "fredUnits/ZM194Z",
-      "iconLarge": "fredUnits/194Large",
-      "iconSmall": "fredUnits/194Small",
-      "map": "fredUnits/ZMM194Z",
-      "timeBetweenFidgets": 0.8,
-      "animationTime": {
-        "walk": 0.8,
-        "attack": 0.8
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/WEREATTK.wav",
-      "defend": "fredUnits/WEREDFND.wav",
-      "killed": "fredUnits/WEREKILL.wav",
-      "move": "fredUnits/WEREMOVE.wav",
-      "wince": "fredUnits/WEREWNCE.wav"
-    },
-    "name": {
-      "singular": "Werewolf",
-      "plural": "Werewolves"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 300
-    },
-    "fightValue": 460,
-    "aiValue": 460,
-    "growth": 4,
-    "horde": 0,
-    "hitPoints": 35,
-    "speed": 7,
-    "attack": 10,
-    "defense": 12,
-    "damage": {
-      "min": 6,
-      "max": 9
-    }
-  },
-  "wake-of-gods.creatures:hellSteed": {
-    "graphics": {
-      "animation": "fredUnits/ZM195Z",
-      "iconLarge": "fredUnits/195Large",
-      "iconSmall": "fredUnits/195Small",
-      "map": "fredMaps/ZMM195Z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.2,
-        "attack": 1.0
-      }
-    },
-    "sound": {
-      "attack": "fredUnits/SATYATTK.wav",
-      "defend": "fredUnits/SATYDFND.wav",
-      "killed": "fredUnits/SATYKILL.wav",
-      "move": "fredUnits/SATYMOVE.wav",
-      "wince": "fredUnits/SATYWNCE.wav"
-    },
-    "name": {
-      "singular": "Satyr",
-      "plural": "Satyrs"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 0,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 200
-    },
-    "fightValue": 324,
-    "aiValue": 351,
-    "growth": 7,
-    "horde": 3,
-    "hitPoints": 25,
-    "speed": 6,
-    "attack": 8,
-    "defense": 8,
-    "damage": {
-      "min": 3,
-      "max": 6
-    },
-    "shots": 0,
-    "doubleWide": false,
-    "abilities#override": {
-      "fred0SPELL_SCHOOL_IMMUNITY": {
-        "type": "SPELL_SCHOOL_IMMUNITY",
-        "subtype": "fire"
-      },
-      "fred1BATTLE_EVENT_TRIGGER": {
-        "type": "BATTLE_EVENT_TRIGGER",
-        "addInfo": {
-          "spell": "mirth",
-          "massive": false
-        },
-        "subtype": "enchanted",
-        "val": 3
-      }
-    }
-  },
-  "wake-of-gods.creatures:dracolich": {
-    "graphics": {
-      "animation": "creatures/dracolich/zm196z",
-      "iconLarge": "fredUnits/196Large",
-      "iconSmall": "fredUnits/196Small",
-      "map": "creatures/dracolich/zmm196z",
-      "timeBetweenFidgets": 1.0,
-      "animationTime": {
-        "walk": 1.0,
-        "attack": 1.0
-      }
-    },
-    "name": {
-      "singular": "Dracolich",
-      "plural": "Dracoliches"
-    },
-    "cost": {
-      "wood": 0,
-      "mercury": 15,
-      "ore": 0,
-      "sulfur": 0,
-      "crystal": 0,
-      "gems": 0,
-      "gold": 25000
-    },
-    "fightValue": 40000,
-    "aiValue": 55000,
-    "growth": 1,
-    "horde": 1,
-    "hitPoints": 800,
-    "speed": 16,
-    "attack": 45,
-    "defense": 45,
-    "damage": {
-      "min": 50,
-      "max": 80
-    },
-    "shots": 0,
-    "abilities": {
-      "canFly": null,
-      "canShoot": null,
-      "deathCloud": null
-    }
-  }
+	"core:pikeman" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPKMAN",
+			"iconLarge" : "fredUnits/0Large",
+			"iconSmall" : "fredUnits/0Small",
+			"map" : "fredMaps/AVWPIKE",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.15,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:halberdier" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHALBD",
+			"iconLarge" : "fredUnits/1Large",
+			"iconSmall" : "fredUnits/1Small",
+			"map" : "fredUnits/AVWPIKX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:archer" : {
+		"graphics" : {
+			"animation" : "fredUnits/CLCBOW",
+			"iconLarge" : "fredUnits/2Large",
+			"iconSmall" : "fredUnits/2Small",
+			"map" : "fredMaps/AVWLCRS",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:marksman" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHCBOW",
+			"iconLarge" : "fredUnits/3Large",
+			"iconSmall" : "fredUnits/3Small",
+			"map" : "fredMaps/AVWHCRS",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:griffin" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGRIFF",
+			"iconLarge" : "fredUnits/4Large",
+			"iconSmall" : "fredUnits/4Small",
+			"map" : "fredMaps/AVWGRIF",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:royalGriffin" : {
+		"graphics" : {
+			"animation" : "fredUnits/CRGRIF",
+			"iconLarge" : "fredUnits/5Large",
+			"iconSmall" : "fredUnits/5Small",
+			"map" : "fredUnits/AVWGRIX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.05,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:swordsman" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSWORD",
+			"iconLarge" : "fredUnits/6Large",
+			"iconSmall" : "fredUnits/6Small",
+			"map" : "fredMaps/AVWSWRD0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.87,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:crusader" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCRUSD",
+			"iconLarge" : "fredUnits/7Large",
+			"iconSmall" : "fredUnits/7Small",
+			"map" : "fredUnits/AVWSWRX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.95,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:monk" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMONKK",
+			"iconLarge" : "fredUnits/8Large",
+			"iconSmall" : "fredUnits/8Small",
+			"map" : "fredMaps/AVWMONK",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:zealot" : {
+		"graphics" : {
+			"animation" : "fredUnits/CZEALT",
+			"iconLarge" : "fredUnits/9Large",
+			"iconSmall" : "fredUnits/9Small",
+			"map" : "fredUnits/AVWMONX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:cavalier" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCAVLR",
+			"iconLarge" : "fredUnits/10Large",
+			"iconSmall" : "fredUnits/10Small",
+			"map" : "fredMaps/AVWCVLR0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:champion" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCHAMP",
+			"iconLarge" : "fredUnits/11Large",
+			"iconSmall" : "fredUnits/11Small",
+			"map" : "fredMaps/AVWCVLX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:angel" : {
+		"graphics" : {
+			"animation" : "fredUnits/CANGEL",
+			"iconLarge" : "fredUnits/12Large",
+			"iconSmall" : "fredUnits/12Small",
+			"map" : "fredMaps/AVWANGL",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.82,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:archangel" : {
+		"graphics" : {
+			"animation" : "fredUnits/CRANGL",
+			"iconLarge" : "fredUnits/13Large",
+			"iconSmall" : "fredUnits/13Small",
+			"map" : "fredUnits/AVWARCH",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.82,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:centaur" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCENTR",
+			"iconLarge" : "fredUnits/14Large",
+			"iconSmall" : "fredUnits/14Small",
+			"map" : "fredMaps/AVWCENT0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		},
+		"shots" : 12
+	},
+	"core:centaurCaptain" : {
+		"graphics" : {
+			"animation" : "fredUnits/CECENT",
+			"iconLarge" : "fredUnits/15Large",
+			"iconSmall" : "fredUnits/15Small",
+			"map" : "fredUnits/AVWCENX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		},
+		"shots" : 12
+	},
+	"core:dwarf" : {
+		"graphics" : {
+			"animation" : "fredUnits/CDWARF",
+			"iconLarge" : "fredUnits/16Large",
+			"iconSmall" : "fredUnits/16Small",
+			"map" : "fredMaps/AVWDWRF0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.98,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:battleDwarf" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBDWAR",
+			"iconLarge" : "fredUnits/17Large",
+			"iconSmall" : "fredUnits/17Small",
+			"map" : "fredUnits/AVWDWRX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.97,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:woodElf" : {
+		"graphics" : {
+			"animation" : "fredUnits/CELF",
+			"iconLarge" : "fredUnits/18Large",
+			"iconSmall" : "fredUnits/18Small",
+			"map" : "fredMaps/AVWELFW0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:grandElf" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGRELF",
+			"iconLarge" : "fredUnits/19Large",
+			"iconSmall" : "fredUnits/19Small",
+			"map" : "fredUnits/AVWELFX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:pegasus" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPEGAS",
+			"iconLarge" : "fredUnits/20Large",
+			"iconSmall" : "fredUnits/20Small",
+			"map" : "fredMaps/AVWPEGA0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.72,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:silverPegasus" : {
+		"graphics" : {
+			"animation" : "fredUnits/CAPEGS",
+			"iconLarge" : "fredUnits/21Large",
+			"iconSmall" : "fredUnits/21Small",
+			"map" : "fredUnits/AVWPEGX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.72,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:dendroidGuard" : {
+		"graphics" : {
+			"animation" : "fredUnits/CTREE",
+			"iconLarge" : "fredUnits/22Large",
+			"iconSmall" : "fredUnits/22Small",
+			"map" : "fredMaps/AVWTREE0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.55,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:dendroidSoldier" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBTREE",
+			"iconLarge" : "fredUnits/23Large",
+			"iconSmall" : "fredUnits/23Small",
+			"map" : "fredUnits/AVWTREX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.55,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:unicorn" : {
+		"graphics" : {
+			"animation" : "fredUnits/CUNICO",
+			"iconLarge" : "fredUnits/24Large",
+			"iconSmall" : "fredUnits/24Small",
+			"map" : "fredMaps/AVWUNIC0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:warUnicorn" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWUNIC",
+			"iconLarge" : "fredUnits/25Large",
+			"iconSmall" : "fredUnits/25Small",
+			"map" : "fredMaps/AVWUNIX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:greenDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGDRAG",
+			"iconLarge" : "fredUnits/26Large",
+			"iconSmall" : "fredUnits/26Small",
+			"map" : "fredMaps/AVWDRAG0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:goldDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CDDRAG",
+			"iconLarge" : "fredUnits/27Large",
+			"iconSmall" : "fredUnits/27Small",
+			"map" : "fredMaps/AVWDRAX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:gremlin" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGREMA",
+			"iconLarge" : "fredUnits/28Large",
+			"iconSmall" : "fredUnits/28Small",
+			"map" : "fredUnits/AVWGREM0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:masterGremlin" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGREMM",
+			"iconLarge" : "fredUnits/29Large",
+			"iconSmall" : "fredUnits/29Small",
+			"map" : "fredUnits/AVWGREX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.75,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:stoneGargoyle" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGARGO",
+			"iconLarge" : "fredUnits/30Large",
+			"iconSmall" : "fredUnits/30Small",
+			"map" : "fredMaps/AVWGARG0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.7,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:obsidianGargoyle" : {
+		"graphics" : {
+			"animation" : "fredUnits/COGARG",
+			"iconLarge" : "fredUnits/31Large",
+			"iconSmall" : "fredUnits/31Small",
+			"map" : "fredUnits/AVWGARX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.7,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:ironGolem" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSGOLE",
+			"iconLarge" : "fredUnits/32Large",
+			"iconSmall" : "fredUnits/32Small",
+			"map" : "fredMaps/AVWGOLM0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:stoneGolem" : {
+		"graphics" : {
+			"animation" : "fredUnits/CIGOLE",
+			"iconLarge" : "fredUnits/33Large",
+			"iconSmall" : "fredUnits/33Small",
+			"map" : "fredUnits/AVWGOLX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.45,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:mage" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMAGE",
+			"iconLarge" : "fredUnits/34Large",
+			"iconSmall" : "fredUnits/34Small",
+			"map" : "fredMaps/AVWMAGE0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:archMage" : {
+		"graphics" : {
+			"animation" : "fredUnits/CAMAGE",
+			"iconLarge" : "fredUnits/35Large",
+			"iconSmall" : "fredUnits/35Small",
+			"map" : "fredMaps/AVWMAGX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:genie" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGENIE",
+			"iconLarge" : "fredUnits/36Large",
+			"iconSmall" : "fredUnits/36Small",
+			"map" : "fredMaps/AVWGENI0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:masterGenie" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSULTA",
+			"iconLarge" : "fredUnits/37Large",
+			"iconSmall" : "fredUnits/37Small",
+			"map" : "fredUnits/AVWGENX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:naga" : {
+		"graphics" : {
+			"animation" : "fredUnits/CNAGA",
+			"iconLarge" : "fredUnits/38Large",
+			"iconSmall" : "fredUnits/38Small",
+			"map" : "fredMaps/AVWNAGA0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:nagaQueen" : {
+		"graphics" : {
+			"animation" : "fredUnits/CNAGAG",
+			"iconLarge" : "fredUnits/39Large",
+			"iconSmall" : "fredUnits/39Small",
+			"map" : "fredUnits/AVWNAGX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:giant" : {
+		"graphics" : {
+			"animation" : "fredUnits/CLTITA",
+			"iconLarge" : "fredUnits/40Large",
+			"iconSmall" : "fredUnits/40Small",
+			"map" : "fredMaps/AVWTITN0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.38,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:titan" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGTITA",
+			"iconLarge" : "fredUnits/41Large",
+			"iconSmall" : "fredUnits/41Small",
+			"map" : "fredUnits/AVWTITX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.38,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:imp" : {
+		"graphics" : {
+			"animation" : "fredUnits/CIMP",
+			"iconLarge" : "fredUnits/42Large",
+			"iconSmall" : "fredUnits/42Small",
+			"map" : "fredMaps/AVWIMP0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Lilin",
+			"plural" : "Lilin"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 50
+		},
+		"fightValue" : 50,
+		"aiValue" : 50,
+		"growth" : 15,
+		"horde" : 8,
+		"hitPoints" : 4,
+		"speed" : 5,
+		"attack" : 2,
+		"defense" : 3,
+		"damage" : {
+			"min" : 1,
+			"max" : 2
+		},
+		"abilities" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"core:familiar" : {
+		"graphics" : {
+			"animation" : "fredUnits/CFAMIL",
+			"iconLarge" : "fredUnits/43Large",
+			"iconSmall" : "fredUnits/43Small",
+			"map" : "fredMaps/AVWIMPX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Succubus",
+			"plural" : "Succubi"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 60
+		},
+		"fightValue" : 60,
+		"aiValue" : 60,
+		"growth" : 15,
+		"horde" : 8,
+		"hitPoints" : 4,
+		"speed" : 7,
+		"attack" : 4,
+		"defense" : 4,
+		"damage" : {
+			"min" : 1,
+			"max" : 2
+		},
+		"abilities" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"core:gog" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGOG",
+			"iconLarge" : "fredUnits/44Large",
+			"iconSmall" : "fredUnits/44Small",
+			"map" : "fredMaps/AVWGOG0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.27,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:magog" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMAGOG",
+			"iconLarge" : "fredUnits/45Large",
+			"iconSmall" : "fredUnits/45Small",
+			"map" : "fredUnits/AVWGOGX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.33,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:hellHound" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHHOUN",
+			"iconLarge" : "fredUnits/46Large",
+			"iconSmall" : "fredUnits/46Small",
+			"map" : "fredMaps/AVWHOUN0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:cerberus" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCERBU",
+			"iconLarge" : "fredUnits/47Large",
+			"iconSmall" : "fredUnits/47Small",
+			"map" : "fredUnits/AVWHOUX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:demon" : {
+		"graphics" : {
+			"animation" : "fredUnits/COHDEM",
+			"iconLarge" : "fredUnits/48Large",
+			"iconSmall" : "fredUnits/48Small",
+			"map" : "fredMaps/AVWDEMN0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.93,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:hornedDemon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CTHDEM",
+			"iconLarge" : "fredUnits/49Large",
+			"iconSmall" : "fredUnits/49Small",
+			"map" : "fredUnits/AVWDEMX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.93,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:pitFiend" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPFIEN",
+			"iconLarge" : "fredUnits/50Large",
+			"iconSmall" : "fredUnits/50Small",
+			"map" : "fredMaps/AVWPITF0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:pitLord" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPFOE",
+			"iconLarge" : "fredUnits/51Large",
+			"iconSmall" : "fredUnits/51Small",
+			"map" : "fredUnits/AVWPITX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:efreet" : {
+		"graphics" : {
+			"animation" : "fredUnits/CEFREE",
+			"iconLarge" : "fredUnits/52Large",
+			"iconSmall" : "fredUnits/52Small",
+			"map" : "fredMaps/AVWEFRE0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:efreetSultan" : {
+		"graphics" : {
+			"animation" : "fredUnits/CEFRES",
+			"iconLarge" : "fredUnits/53Large",
+			"iconSmall" : "fredUnits/53Small",
+			"map" : "fredUnits/AVWEFRX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:devil" : {
+		"graphics" : {
+			"animation" : "fredUnits/CDEVIL",
+			"iconLarge" : "fredUnits/54Large",
+			"iconSmall" : "fredUnits/54Small",
+			"map" : "fredUnits/AVWDEVL0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:archDevil" : {
+		"graphics" : {
+			"animation" : "fredUnits/CADEVL",
+			"iconLarge" : "fredUnits/55Large",
+			"iconSmall" : "fredUnits/55Small",
+			"map" : "fredUnits/AVWDEVX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:skeleton" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSKELE",
+			"iconLarge" : "fredUnits/56Large",
+			"iconSmall" : "fredUnits/56Small",
+			"map" : "fredMaps/AVWSKEL0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:skeletonWarrior" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWSKEL",
+			"iconLarge" : "fredUnits/57Large",
+			"iconSmall" : "fredUnits/57Small",
+			"map" : "fredUnits/AVWSKEX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:walkingDead" : {
+		"graphics" : {
+			"animation" : "fredUnits/CZOMBI",
+			"iconLarge" : "fredUnits/58Large",
+			"iconSmall" : "fredUnits/58Small",
+			"map" : "fredMaps/AVWZOMB0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.3,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:zombieLord" : {
+		"graphics" : {
+			"animation" : "fredUnits/CZOMLO",
+			"iconLarge" : "fredUnits/59Large",
+			"iconSmall" : "fredUnits/59Small",
+			"map" : "fredMaps/AVWZOMX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.3,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:wight" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWIGHT",
+			"iconLarge" : "fredUnits/60Large",
+			"iconSmall" : "fredUnits/60Small",
+			"map" : "fredMaps/AVWWIGH",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:wraith" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWRAIT",
+			"iconLarge" : "fredUnits/61Large",
+			"iconSmall" : "fredUnits/61Small",
+			"map" : "fredMaps/AVWWIGX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:vampire" : {
+		"graphics" : {
+			"animation" : "FMONSZ06",
+			"iconLarge" : "fredUnits/62Large",
+			"iconSmall" : "fredUnits/62Small",
+			"map" : "FMONS006",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:vampireLord" : {
+		"graphics" : {
+			"animation" : "FMONSZ07",
+			"iconLarge" : "fredUnits/63Large",
+			"iconSmall" : "fredUnits/63Small",
+			"map" : "FMONS007",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Nosferatu",
+			"plural" : "Nosferatu"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 500
+		},
+		"fightValue" : 652,
+		"aiValue" : 783,
+		"growth" : 4,
+		"horde" : 0,
+		"hitPoints" : 40,
+		"speed" : 9,
+		"attack" : 10,
+		"defense" : 10,
+		"damage" : {
+			"min" : 5,
+			"max" : 8
+		}
+	},
+	"core:lich" : {
+		"graphics" : {
+			"animation" : "fredUnits/CLICH",
+			"iconLarge" : "fredUnits/64Large",
+			"iconSmall" : "fredUnits/64Small",
+			"map" : "fredMaps/AVWLICH0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:powerLich" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPLICH",
+			"iconLarge" : "fredUnits/65Large",
+			"iconSmall" : "fredUnits/65Small",
+			"map" : "fredMaps/AVWLICX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:blackKnight" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBKNIG",
+			"iconLarge" : "fredUnits/66Large",
+			"iconSmall" : "fredUnits/66Small",
+			"map" : "fredMaps/AVWBKNI0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:dreadKnight" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBLORD",
+			"iconLarge" : "fredUnits/67Large",
+			"iconSmall" : "fredUnits/67Small",
+			"map" : "fredUnits/AVWBKNX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:boneDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CNDRGN",
+			"iconLarge" : "fredUnits/68Large",
+			"iconSmall" : "fredUnits/68Small",
+			"map" : "fredUnits/AVWBONE0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.75,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:ghostDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHDRGN",
+			"iconLarge" : "fredUnits/69Large",
+			"iconSmall" : "fredUnits/69Small",
+			"map" : "fredUnits/AVWBONX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.75,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:troglodyte" : {
+		"graphics" : {
+			"animation" : "fredUnits/CTROGL",
+			"iconLarge" : "fredUnits/70Large",
+			"iconSmall" : "fredUnits/70Small",
+			"map" : "fredUnits/AVWTROG0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.8,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:infernalTroglodyte" : {
+		"graphics" : {
+			"animation" : "fredUnits/CITROG",
+			"iconLarge" : "fredUnits/71Large",
+			"iconSmall" : "fredUnits/71Small",
+			"map" : "fredUnits/AVWINFR",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.8,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:harpy" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHARPY",
+			"iconLarge" : "fredUnits/72Large",
+			"iconSmall" : "fredUnits/72Small",
+			"map" : "fredMaps/AVWHARP0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.85,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:harpyHag" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHARPH",
+			"iconLarge" : "fredUnits/73Large",
+			"iconSmall" : "fredUnits/73Small",
+			"map" : "fredUnits/AVWHARX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.85,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:beholder" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBEHOL",
+			"iconLarge" : "fredUnits/74Large",
+			"iconSmall" : "fredUnits/74Small",
+			"map" : "fredMaps/AVWBEHL0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:evilEye" : {
+		"graphics" : {
+			"animation" : "fredUnits/CEVEYE",
+			"iconLarge" : "fredUnits/75Large",
+			"iconSmall" : "fredUnits/75Small",
+			"map" : "fredUnits/AVWBEHX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:medusa" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMEDUS",
+			"iconLarge" : "fredUnits/76Large",
+			"iconSmall" : "fredUnits/76Small",
+			"map" : "fredMaps/AVWMEDS",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:medusaQueen" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMEDUQ",
+			"iconLarge" : "fredUnits/77Large",
+			"iconSmall" : "fredUnits/77Small",
+			"map" : "fredUnits/AVWMEDX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:minotaur" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMINOT",
+			"iconLarge" : "fredUnits/78Large",
+			"iconSmall" : "fredUnits/78Small",
+			"map" : "fredMaps/AVWMINO",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.05,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:minotaurKing" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMINOK",
+			"iconLarge" : "fredUnits/79Large",
+			"iconSmall" : "fredUnits/79Small",
+			"map" : "fredUnits/AVWMINX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.05,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:manticore" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMCORE",
+			"iconLarge" : "fredUnits/80Large",
+			"iconSmall" : "fredUnits/80Small",
+			"map" : "fredMaps/AVWMANT0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.8,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:scorpicore" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCMCOR",
+			"iconLarge" : "fredUnits/81Large",
+			"iconSmall" : "fredUnits/81Small",
+			"map" : "fredUnits/AVWMANX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.8,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:redDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CRDRGN",
+			"iconLarge" : "fredUnits/82Large",
+			"iconSmall" : "fredUnits/82Small",
+			"map" : "fredMaps/AVWRDRG",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:blackDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBDRGN",
+			"iconLarge" : "fredUnits/83Large",
+			"iconSmall" : "fredUnits/83Small",
+			"map" : "fredUnits/AVWDDRX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:goblin" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGOBLI",
+			"iconLarge" : "fredUnits/84Large",
+			"iconSmall" : "fredUnits/84Small",
+			"map" : "fredUnits/AVWGOBL0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.21,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:hobgoblin" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHGOBL",
+			"iconLarge" : "fredUnits/85Large",
+			"iconSmall" : "fredUnits/85Small",
+			"map" : "fredUnits/AVWGOBX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.24,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:goblinWolfRider" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBWLFR",
+			"iconLarge" : "fredUnits/86Large",
+			"iconSmall" : "fredUnits/86Small",
+			"map" : "fredMaps/AVWWOLF0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.93,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:hobgoblinWolfRider" : {
+		"graphics" : {
+			"animation" : "fredUnits/CUWLFR",
+			"iconLarge" : "fredUnits/87Large",
+			"iconSmall" : "fredUnits/87Small",
+			"map" : "fredUnits/AVWWOLX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.93,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:orc" : {
+		"graphics" : {
+			"animation" : "fredUnits/CORC",
+			"iconLarge" : "fredUnits/88Large",
+			"iconSmall" : "fredUnits/88Small",
+			"map" : "fredMaps/AVWORC0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:orcChieftain" : {
+		"graphics" : {
+			"animation" : "fredUnits/CORCCH",
+			"iconLarge" : "fredUnits/89Large",
+			"iconSmall" : "fredUnits/89Small",
+			"map" : "fredUnits/AVWORCX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:ogre" : {
+		"graphics" : {
+			"animation" : "fredUnits/COGRE",
+			"iconLarge" : "fredUnits/90Large",
+			"iconSmall" : "fredUnits/90Small",
+			"map" : "fredMaps/AVWOGRE0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.28,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:ogreMage" : {
+		"graphics" : {
+			"animation" : "fredUnits/COGMAG",
+			"iconLarge" : "fredUnits/91Large",
+			"iconSmall" : "fredUnits/91Small",
+			"map" : "fredUnits/AVWOGRX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.28,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:roc" : {
+		"graphics" : {
+			"animation" : "fredUnits/CROC",
+			"iconLarge" : "fredUnits/92Large",
+			"iconSmall" : "fredUnits/92Small",
+			"map" : "fredMaps/AVWROC0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:thunderbird" : {
+		"graphics" : {
+			"animation" : "fredUnits/CTBIRD",
+			"iconLarge" : "fredUnits/93Large",
+			"iconSmall" : "fredUnits/93Small",
+			"map" : "fredUnits/AVWROCX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:cyclop" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCYCLR",
+			"iconLarge" : "fredUnits/94Large",
+			"iconSmall" : "fredUnits/94Small",
+			"map" : "fredMaps/AVWCYCL0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:cyclopKing" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCYCLLOR",
+			"iconLarge" : "fredUnits/95Large",
+			"iconSmall" : "fredUnits/95Small",
+			"map" : "fredMaps/AVWCYCX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:behemoth" : {
+		"graphics" : {
+			"animation" : "fredUnits/CYBEHE",
+			"iconLarge" : "fredUnits/96Large",
+			"iconSmall" : "fredUnits/96Small",
+			"map" : "fredMaps/AVWBHMT0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.17,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:ancientBehemoth" : {
+		"graphics" : {
+			"animation" : "fredUnits/CABEHE",
+			"iconLarge" : "fredUnits/97Large",
+			"iconSmall" : "fredUnits/97Small",
+			"map" : "fredUnits/AVWBHMX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.17,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:gnoll" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGNOLL",
+			"iconLarge" : "fredUnits/98Large",
+			"iconSmall" : "fredUnits/98Small",
+			"map" : "fredMaps/AVWGNLL0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:gnollMarauder" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGNOLM",
+			"iconLarge" : "fredUnits/99Large",
+			"iconSmall" : "fredUnits/99Small",
+			"map" : "fredMaps/AVWGNLX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:lizardman" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPLIZA",
+			"iconLarge" : "fredUnits/100Large",
+			"iconSmall" : "fredUnits/100Small",
+			"map" : "fredMaps/AVWLIZR",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:lizardWarrior" : {
+		"graphics" : {
+			"animation" : "fredUnits/CALIZA",
+			"iconLarge" : "fredUnits/101Large",
+			"iconSmall" : "fredUnits/101Small",
+			"map" : "fredMaps/AVWLIZX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.9,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:gorgon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCGORG",
+			"iconLarge" : "fredUnits/102Large",
+			"iconSmall" : "fredUnits/102Small",
+			"map" : "fredMaps/AVWGORG",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Coatl",
+			"plural" : "Coatls"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 525
+		},
+		"fightValue" : 890,
+		"aiValue" : 890,
+		"growth" : 3,
+		"horde" : 0,
+		"hitPoints" : 70,
+		"speed" : 6,
+		"attack" : 10,
+		"defense" : 14,
+		"damage" : {
+			"min" : 12,
+			"max" : 16
+		},
+		"abilities" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"core:mightyGorgon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBGOG",
+			"iconLarge" : "fredUnits/103Large",
+			"iconSmall" : "fredUnits/103Small",
+			"map" : "fredUnits/AVWGORX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Quetzalcoatl",
+			"plural" : "Quetzalcoatls"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 600
+		},
+		"fightValue" : 1028,
+		"aiValue" : 1028,
+		"growth" : 3,
+		"horde" : 0,
+		"hitPoints" : 70,
+		"speed" : 7,
+		"attack" : 11,
+		"defense" : 16,
+		"damage" : {
+			"min" : 12,
+			"max" : 16
+		},
+		"abilities" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"core:serpentFly" : {
+		"graphics" : {
+			"animation" : "fredUnits/CDRFLY",
+			"iconLarge" : "fredUnits/104Large",
+			"iconSmall" : "fredUnits/104Small",
+			"map" : "fredMaps/AVWDFLY",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.77,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:fireDragonFly" : {
+		"graphics" : {
+			"animation" : "fredUnits/CDRFIR",
+			"iconLarge" : "fredUnits/105Large",
+			"iconSmall" : "fredUnits/105Small",
+			"map" : "fredMaps/AVWDFIR",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.77,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:basilisk" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBASIL",
+			"iconLarge" : "fredUnits/106Large",
+			"iconSmall" : "fredUnits/106Small",
+			"map" : "fredMaps/AVWBASL",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:greaterBasilisk" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGBASI",
+			"iconLarge" : "fredUnits/107Large",
+			"iconSmall" : "fredUnits/107Small",
+			"map" : "fredMaps/AVWGBAS",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:wyvern" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWYVER",
+			"iconLarge" : "fredUnits/108Large",
+			"iconSmall" : "fredUnits/108Small",
+			"map" : "fredMaps/AVWWYVR",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.67,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:wyvernMonarch" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWYVMN",
+			"iconLarge" : "fredUnits/109Large",
+			"iconSmall" : "fredUnits/109Small",
+			"map" : "fredUnits/AVWWYVX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.67,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:hydra" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHYDRA",
+			"iconLarge" : "fredUnits/110Large",
+			"iconSmall" : "fredUnits/110Small",
+			"map" : "fredMaps/AVWHYDR",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:chaosHydra" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCHYDR",
+			"iconLarge" : "fredUnits/111Large",
+			"iconSmall" : "fredUnits/111Small",
+			"map" : "fredUnits/AVWHYDX0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:airElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CAELEM",
+			"iconLarge" : "fredUnits/112Large",
+			"iconSmall" : "fredUnits/112Small",
+			"map" : "fredUnits/AVWELMA0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:earthElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CEELEM",
+			"iconLarge" : "fredUnits/113Large",
+			"iconSmall" : "fredUnits/113Small",
+			"map" : "fredUnits/AVWELME0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:fireElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CFELEM",
+			"iconLarge" : "fredUnits/114Large",
+			"iconSmall" : "fredUnits/114Small",
+			"map" : "fredUnits/AVWELMF0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:waterElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWELEM",
+			"iconLarge" : "fredUnits/115Large",
+			"iconSmall" : "fredUnits/115Small",
+			"map" : "fredUnits/AVWELMW0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.87,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:goldGolem" : {
+		"graphics" : {
+			"animation" : "fredUnits/CGGOLE",
+			"iconLarge" : "fredUnits/116Large",
+			"iconSmall" : "fredUnits/116Small",
+			"map" : "fredMaps/AVWGLMG0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:diamondGolem" : {
+		"graphics" : {
+			"animation" : "fredUnits/CDGOLE",
+			"iconLarge" : "fredUnits/117Large",
+			"iconSmall" : "fredUnits/117Small",
+			"map" : "fredUnits/AVWGLMD0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.27,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:pixie" : {
+		"graphics" : {
+			"animation" : "FMONSZ05",
+			"iconLarge" : "fredUnits/118Large",
+			"iconSmall" : "fredUnits/118Small",
+			"map" : "FMONS005",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:sprite" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSPRITE",
+			"iconLarge" : "fredUnits/119Large",
+			"iconSmall" : "fredUnits/119Small",
+			"map" : "fredUnits/AVWSPRIT",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:psychicElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPSYEL",
+			"iconLarge" : "fredUnits/120Large",
+			"iconSmall" : "fredUnits/120Small",
+			"map" : "fredUnits/AVWPSYE",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:magicElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMAGEL",
+			"iconLarge" : "fredUnits/121Large",
+			"iconSmall" : "fredUnits/121Small",
+			"map" : "fredUnits/AVWMAGEL",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:iceElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CICEE",
+			"iconLarge" : "fredUnits/123Large",
+			"iconSmall" : "fredUnits/123Small",
+			"map" : "fredUnits/AVWICEE",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:magmaElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSTONE",
+			"iconLarge" : "fredUnits/125Large",
+			"iconSmall" : "fredUnits/125Small",
+			"map" : "fredUnits/AVWSTONE",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.77,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:stormElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSTORM",
+			"iconLarge" : "fredUnits/127Large",
+			"iconSmall" : "fredUnits/127Small",
+			"map" : "fredUnits/AVWSTORM",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:energyElemental" : {
+		"graphics" : {
+			"animation" : "fredUnits/CNRG",
+			"iconLarge" : "fredUnits/129Large",
+			"iconSmall" : "fredUnits/129Small",
+			"map" : "fredUnits/AVWNRG",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.67,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:firebird" : {
+		"graphics" : {
+			"animation" : "fredUnits/CFBIRD",
+			"iconLarge" : "fredUnits/130Large",
+			"iconSmall" : "fredUnits/130Small",
+			"map" : "fredUnits/AVWFBIRD",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:phoenix" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPHX",
+			"iconLarge" : "fredUnits/131Large",
+			"iconSmall" : "fredUnits/131Small",
+			"map" : "fredUnits/AVWPHX",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Phoenix",
+			"plural" : "Phoenixes"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 1,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 2000
+		},
+		"fightValue" : 4929,
+		"aiValue" : 6721,
+		"growth" : 2,
+		"horde" : 0,
+		"hitPoints" : 200,
+		"speed" : 21,
+		"attack" : 21,
+		"defense" : 18,
+		"damage" : {
+			"min" : 30,
+			"max" : 40
+		},
+		"abilities" : {
+			"fred0HATE" : {
+				"type" : "HATE",
+				"subtype" : "azureDragon",
+				"val" : 20
+			}
+		}
+	},
+	"core:azureDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CADRGN",
+			"iconLarge" : "fredUnits/132Large",
+			"iconSmall" : "fredUnits/132Small",
+			"map" : "fredMaps/AVWAZURE",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Frost Dragon",
+			"plural" : "Frost Dragons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 20,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 30000
+		},
+		"fightValue" : 56315,
+		"aiValue" : 78845,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 1000,
+		"speed" : 19,
+		"attack" : 50,
+		"defense" : 50,
+		"damage" : {
+			"min" : 70,
+			"max" : 80
+		},
+		"abilities" : {
+			"fred0HATE" : {
+				"type" : "HATE",
+				"subtype" : "phoenix",
+				"val" : 20
+			},
+			"fred1ENEMY_DEFENCE_REDUCTION" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 1
+			},
+			"fred2SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "iceBolt",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			},
+			"fred3SPELL_IMMUNITY" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "iceBolt"
+			},
+			"fred4SPELL_IMMUNITY" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "frostRing"
+			}
+		}
+	},
+	"core:crystalDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CCDRGN",
+			"iconLarge" : "fredUnits/133Large",
+			"iconSmall" : "fredUnits/133Small",
+			"map" : "fredMaps/AVWCDRG",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.1,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Crystal Dragon",
+			"plural" : "Crystal Dragons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 10,
+			"gems" : 0,
+			"gold" : 20000
+		},
+		"fightValue" : 30260,
+		"aiValue" : 39338,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 800,
+		"speed" : 16,
+		"attack" : 40,
+		"defense" : 40,
+		"damage" : {
+			"min" : 60,
+			"max" : 75
+		}
+	},
+	"core:fairieDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/CFDRGN",
+			"iconLarge" : "fredUnits/134Large",
+			"iconSmall" : "fredUnits/134Small",
+			"map" : "fredMaps/AVWFDRG",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Will 'O Wisp",
+			"plural" : "Will 'O Wisps"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 8,
+			"gold" : 10000
+		},
+		"fightValue" : 16317,
+		"aiValue" : 19580,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 500,
+		"speed" : 15,
+		"attack" : 20,
+		"defense" : 20,
+		"damage" : {
+			"min" : 20,
+			"max" : 30
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			},
+			"fred1MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred2MAGIC_MIRROR" : {
+				"type" : "MAGIC_MIRROR",
+				"val" : 20
+			},
+			"fred3SPELL_DAMAGE_REDUCTION" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 100
+			}
+		}
+	},
+	"core:rustDragon" : {
+		"graphics" : {
+			"animation" : "FMONSZ08",
+			"iconLarge" : "fredUnits/135Large",
+			"iconSmall" : "fredUnits/135Small",
+			"map" : "FMONS008",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Acid Dragon",
+			"plural" : "Acid Dragons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 14,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 25000
+		},
+		"fightValue" : 55000,
+		"aiValue" : 77000,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 1000,
+		"speed" : 18,
+		"attack" : 45,
+		"defense" : 45,
+		"damage" : {
+			"min" : 65,
+			"max" : 75
+		}
+	},
+	"core:enchanter" : {
+		"graphics" : {
+			"animation" : "fredUnits/CENCH",
+			"iconLarge" : "fredUnits/136Large",
+			"iconSmall" : "fredUnits/136Small",
+			"map" : "fredUnits/AVWENCH",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Leprechaun",
+			"plural" : "Leprechauns"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 40
+		},
+		"fightValue" : 60,
+		"aiValue" : 75,
+		"growth" : 15,
+		"horde" : 0,
+		"hitPoints" : 5,
+		"speed" : 5,
+		"attack" : 4,
+		"defense" : 2,
+		"damage" : {
+			"min" : 1,
+			"max" : 3
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0MAGIC_RESISTANCE" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 100
+			},
+			"fred1SPELL_RESISTANCE_AURA" : {
+				"type" : "SPELL_RESISTANCE_AURA",
+				"val" : 20
+			},
+			"fred2BATTLE_EVENT_TRIGGER" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"addInfo" : {
+					"spell" : "fortune",
+					"massive" : true
+				},
+				"subtype" : "enchanted",
+				"val" : 3
+			},
+			"fred3SPELL_DAMAGE_REDUCTION" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 100
+			}
+		}
+	},
+	"core:sharpshooter" : {
+		"graphics" : {
+			"animation" : "fredUnits/CSHARP",
+			"iconLarge" : "fredUnits/137Large",
+			"iconSmall" : "fredUnits/137Small",
+			"map" : "fredMaps/AVWSHARP",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/PIRTATTK.wav",
+			"defend" : "fredUnits/PIRTDFND.wav",
+			"killed" : "fredUnits/PIRTKILL.wav",
+			"move" : "fredUnits/PIRTMOVE.wav",
+			"shoot" : "fredUnits/PIRTSHOT.wav",
+			"wince" : "fredUnits/PIRTWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Pirate",
+			"plural" : "Pirates"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 400
+		},
+		"fightValue" : 415,
+		"aiValue" : 585,
+		"growth" : 7,
+		"horde" : 0,
+		"hitPoints" : 15,
+		"speed" : 7,
+		"attack" : 10,
+		"defense" : 8,
+		"damage" : {
+			"min" : 10,
+			"max" : 10
+		},
+		"shots" : 16,
+		"abilities" : {
+			"fred0FREE_SHOOTING" : {
+				"type" : "FREE_SHOOTING"
+			},
+			"fred1NO_MELEE_PENALTY" : {
+				"type" : "NO_MELEE_PENALTY"
+			}
+		}
+	},
+	"core:halfling" : {
+		"graphics" : {
+			"animation" : "fredUnits/CHALF",
+			"iconLarge" : "fredUnits/138Large",
+			"iconSmall" : "fredUnits/138Small",
+			"map" : "fredMaps/AVWHALF",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		}
+	},
+	"core:peasant" : {
+		"graphics" : {
+			"animation" : "fredUnits/CPEAS",
+			"iconLarge" : "fredUnits/139Large",
+			"iconSmall" : "fredUnits/139Small",
+			"map" : "fredMaps/AVWPEAS",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Sea Dog",
+			"plural" : "Sea Dogs"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 400
+		},
+		"fightValue" : 588,
+		"aiValue" : 588,
+		"growth" : 9,
+		"horde" : 0,
+		"hitPoints" : 15,
+		"speed" : 6,
+		"attack" : 7,
+		"defense" : 5,
+		"damage" : {
+			"min" : 7,
+			"max" : 10
+		},
+		"shots" : 0,
+		"abilities#override" : {}
+	},
+	"core:boar" : {
+		"graphics" : {
+			"animation" : "fredUnits/CBOAR",
+			"iconLarge" : "fredUnits/140Large",
+			"iconSmall" : "fredUnits/140Small",
+			"map" : "fredUnits/AVWBOAR",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Sea Serpent",
+			"plural" : "Sea Serpents"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 20000
+		},
+		"fightValue" : 30260,
+		"aiValue" : 39338,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 800,
+		"speed" : 16,
+		"attack" : 40,
+		"defense" : 40,
+		"damage" : {
+			"min" : 60,
+			"max" : 75
+		},
+		"abilities" : {
+			"fred0HATE" : {
+				"type" : "HATE",
+				"subtype" : "troll",
+				"val" : 20
+			},
+			"fred1HATE" : {
+				"type" : "HATE",
+				"subtype" : "wake-of-gods.creatures:santaGremlin",
+				"val" : 20
+			}
+		}
+	},
+	"core:mummy" : {
+		"graphics" : {
+			"animation" : "fredUnits/CMUMMY",
+			"iconLarge" : "fredUnits/141Large",
+			"iconSmall" : "fredUnits/141Small",
+			"map" : "fredMaps/AVWMUMY",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Hunting Horror",
+			"plural" : "Hunting Horrors"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 1,
+			"gems" : 0,
+			"gold" : 2800
+		},
+		"fightValue" : 3654,
+		"aiValue" : 4872,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 180,
+		"speed" : 18,
+		"attack" : 18,
+		"defense" : 18,
+		"damage" : {
+			"min" : 40,
+			"max" : 50
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			},
+			"fred1MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred2FEARFUL" : {
+				"type" : "FEARFUL",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
+					"OPPOSITE_SIDE"
+				],
+				"val" : 10
+			},
+			"fred3FEARFUL" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0
+			},
+			"fred4SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "curse",
+				"val" : 100
+			}
+		}
+	},
+	"core:nomad" : {
+		"graphics" : {
+			"animation" : "FMONSZ01",
+			"iconLarge" : "fredUnits/142Large",
+			"iconSmall" : "fredUnits/142Small",
+			"map" : "FMONS001",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Scorpius",
+			"plural" : "Scorpiae"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 1500
+		},
+		"fightValue" : 2050,
+		"aiValue" : 2400,
+		"growth" : 7,
+		"horde" : 0,
+		"hitPoints" : 110,
+		"speed" : 9,
+		"attack" : 18,
+		"defense" : 16,
+		"damage" : {
+			"min" : 20,
+			"max" : 24
+		},
+		"abilities" : {
+			"fred0SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "poison",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			},
+			"fred1SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "paralyze",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			}
+		}
+	},
+	"core:rogue" : {
+		"graphics" : {
+			"animation" : "FMONSZ10",
+			"iconLarge" : "fredUnits/143Large",
+			"iconSmall" : "fredUnits/143Small",
+			"map" : "FMONS015",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Rogue",
+			"plural" : "Rogues"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 100
+		},
+		"fightValue" : 135,
+		"aiValue" : 135,
+		"growth" : 8,
+		"horde" : 0,
+		"hitPoints" : 10,
+		"speed" : 6,
+		"attack" : 8,
+		"defense" : 3,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		}
+	},
+	"core:troll" : {
+		"graphics" : {
+			"animation" : "FMONSZ12",
+			"iconLarge" : "fredUnits/144Large",
+			"iconSmall" : "fredUnits/144Small",
+			"map" : "FMONS018",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Deep One",
+			"plural" : "Deep Ones"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 600
+		},
+		"fightValue" : 1028,
+		"aiValue" : 1028,
+		"growth" : 3,
+		"horde" : 0,
+		"hitPoints" : 70,
+		"speed" : 6,
+		"attack" : 11,
+		"defense" : 16,
+		"damage" : {
+			"min" : 12,
+			"max" : 16
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred1HATE" : {
+				"type" : "HATE",
+				"subtype" : "boar",
+				"val" : 50
+			}
+		}
+	},
+	"wake-of-gods.level8units:supremeArchangel" : {
+		"graphics" : {
+			"animation" : "creatures/supremeArchangel/zm150z",
+			"iconLarge" : "fredUnits/150Large",
+			"iconSmall" : "fredUnits/150Small",
+			"map" : "creatures/supremeArchangel/zmm150z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.82,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Supreme Archangel",
+			"plural" : "Supreme Archangels"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 4,
+			"gold" : 10000
+		},
+		"fightValue" : 18250,
+		"aiValue" : 26300,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 500,
+		"speed" : 18,
+		"attack" : 40,
+		"defense" : 40,
+		"damage" : {
+			"min" : 75,
+			"max" : 75
+		}
+	},
+	"wake-of-gods.level8units:diamondDragon" : {
+		"graphics" : {
+			"animation" : "FMONSZ09",
+			"iconLarge" : "fredUnits/151Large",
+			"iconSmall" : "fredUnits/151Small",
+			"map" : "FMONS009",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.1,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/DDRAATTK.wav",
+			"defend" : "fredUnits/DDRADFND.wav",
+			"killed" : "fredUnits/DDRAKILL.wav",
+			"move" : "fredUnits/DDRAMOVE.wav",
+			"wince" : "fredUnits/DDRAWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Diamond Dragon",
+			"plural" : "Diamond Dragons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 10,
+			"gold" : 25000
+		},
+		"fightValue" : 40000,
+		"aiValue" : 25500,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 900,
+		"speed" : 16,
+		"attack" : 43,
+		"defense" : 50,
+		"damage" : {
+			"min" : 70,
+			"max" : 75
+		},
+		"abilities" : {
+			"flying" : null,
+			"fireBreath" : null
+		}
+	},
+	"wake-of-gods.level8units:lordOfThunder" : {
+		"graphics" : {
+			"animation" : "creatures/lordOfThunder/zm152z",
+			"iconLarge" : "fredUnits/152Large",
+			"iconSmall" : "fredUnits/152Small",
+			"map" : "creatures/lordOfThunder/zmm152z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.38,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Lord of Thunder",
+			"plural" : "Lords of Thunder"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 3,
+			"gold" : 10000
+		},
+		"fightValue" : 15000,
+		"aiValue" : 22500,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 600,
+		"speed" : 12,
+		"attack" : 32,
+		"defense" : 32,
+		"damage" : {
+			"min" : 60,
+			"max" : 75
+		}
+	},
+	"wake-of-gods.level8units:hellBaron" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM153Z",
+			"iconLarge" : "fredUnits/153Large",
+			"iconSmall" : "fredUnits/153Small",
+			"map" : "creatures/hellBaron/zmm153z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Hell Baron",
+			"plural" : "Hell Barons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 3,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 9000
+		},
+		"fightValue" : 19250,
+		"aiValue" : 25700,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 400,
+		"speed" : 17,
+		"attack" : 35,
+		"defense" : 37,
+		"damage" : {
+			"min" : 45,
+			"max" : 60
+		}
+	},
+	"wake-of-gods.level8units:bloodDragon" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM154Z",
+			"iconLarge" : "fredUnits/154Large",
+			"iconSmall" : "fredUnits/154Small",
+			"map" : "fredMaps/ZMM154Z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.75,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Blood Dragon",
+			"plural" : "Blood Dragons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 2,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 6000
+		},
+		"fightValue" : 12000,
+		"aiValue" : 15000,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 400,
+		"speed" : 14,
+		"attack" : 25,
+		"defense" : 23,
+		"damage" : {
+			"min" : 38,
+			"max" : 75
+		}
+	},
+	"wake-of-gods.level8units:darknessDragon" : {
+		"graphics" : {
+			"animation" : "FMONSZ11",
+			"iconLarge" : "fredUnits/155Large",
+			"iconSmall" : "fredUnits/155Small",
+			"map" : "FMONS016",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.6,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Shadow Dragon",
+			"plural" : "Shadow Dragons"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 3,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 8000
+		},
+		"fightValue" : 20000,
+		"aiValue" : 26000,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 600,
+		"speed" : 15,
+		"attack" : 33,
+		"defense" : 33,
+		"damage" : {
+			"min" : 60,
+			"max" : 75
+		}
+	},
+	"wake-of-gods.level8units:ghostBehemoth" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM156Z",
+			"iconLarge" : "fredUnits/156Large",
+			"iconSmall" : "fredUnits/156Small",
+			"map" : "fredUnits/ZMM156Z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.17,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Ghost Behemoth",
+			"plural" : "Ghost Behemoths"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 2,
+			"gems" : 0,
+			"gold" : 6000
+		},
+		"fightValue" : 16250,
+		"aiValue" : 18250,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 600,
+		"speed" : 9,
+		"attack" : 40,
+		"defense" : 40,
+		"damage" : {
+			"min" : 45,
+			"max" : 75
+		}
+	},
+	"wake-of-gods.level8units:hellHydra" : {
+		"graphics" : {
+			"animation" : "creatures/hellHydra/zm157z",
+			"iconLarge" : "fredUnits/157Large",
+			"iconSmall" : "fredUnits/157Small",
+			"map" : "creatures/hellHydra/zmm157z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Hell Hydra",
+			"plural" : "Hell Hydras"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 2,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 7000
+		},
+		"fightValue" : 15750,
+		"aiValue" : 17750,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 500,
+		"speed" : 10,
+		"attack" : 25,
+		"defense" : 27,
+		"damage" : {
+			"min" : 38,
+			"max" : 68
+		}
+	},
+	"wake-of-gods.level8units:sacredPhoenix" : {
+		"graphics" : {
+			"animation" : "creatures/sacredPhoenix/zm158z",
+			"iconLarge" : "fredUnits/158Large",
+			"iconSmall" : "fredUnits/158Small",
+			"map" : "creatures/sacredPhoenix/zmm158z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Sacred Phoenix",
+			"plural" : "Sacred Phoenixes"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 3,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 5000
+		},
+		"fightValue" : 17750,
+		"aiValue" : 23000,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 400,
+		"speed" : 21,
+		"attack" : 28,
+		"defense" : 28,
+		"damage" : {
+			"min" : 45,
+			"max" : 60
+		}
+	},
+	"wake-of-gods.creatures:ghost" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM159G",
+			"iconLarge" : "fredUnits/159Large",
+			"iconSmall" : "fredUnits/159Small",
+			"map" : "fredMaps/Z358O8",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/GHSTATTK.wav",
+			"defend" : "fredUnits/GHSTDFND.wav",
+			"killed" : "fredUnits/GHSTKILL.wav",
+			"move" : "fredUnits/GHSTMOVE.wav",
+			"wince" : "fredUnits/GHSTWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Ghost",
+			"plural" : "Ghosts"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 40
+		},
+		"fightValue" : 60,
+		"aiValue" : 75,
+		"growth" : 15,
+		"horde" : 0,
+		"hitPoints" : 4,
+		"speed" : 5,
+		"attack" : 4,
+		"defense" : 2,
+		"damage" : {
+			"min" : 1,
+			"max" : 3
+		}
+	},
+	"wake-of-gods.messengersandemissaries:emissaryOfWar" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM160G",
+			"iconLarge" : "fredUnits/160Large",
+			"iconSmall" : "fredUnits/160Small",
+			"map" : "fredUnits/ZMM160G",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 2.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Emissary of War",
+			"plural" : "Emissaries of War"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 30000
+		},
+		"fightValue" : 10,
+		"aiValue" : 20000,
+		"growth" : 15,
+		"horde" : 0,
+		"hitPoints" : 2000,
+		"speed" : 4,
+		"attack" : 0,
+		"defense" : 10,
+		"damage" : {
+			"min" : 0,
+			"max" : 0
+		}
+	},
+	"wake-of-gods.messengersandemissaries:emissaryOfPeace" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM161G",
+			"iconLarge" : "fredUnits/161Large",
+			"iconSmall" : "fredUnits/161Small",
+			"map" : "fredUnits/ZMM161G",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 2.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Emissary of Peace",
+			"plural" : "Emissaries of Peace"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 30000
+		},
+		"fightValue" : 10,
+		"aiValue" : 20000,
+		"growth" : 15,
+		"horde" : 0,
+		"hitPoints" : 2000,
+		"speed" : 4,
+		"attack" : 0,
+		"defense" : 10,
+		"damage" : {
+			"min" : 0,
+			"max" : 0
+		}
+	},
+	"wake-of-gods.messengersandemissaries:emissaryOfMana" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM162G",
+			"iconLarge" : "fredUnits/162Large",
+			"iconSmall" : "fredUnits/162Small",
+			"map" : "fredUnits/ZMM162G",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 2.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Emissary of Mana",
+			"plural" : "Emissaries of Mana"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 30000
+		},
+		"fightValue" : 10,
+		"aiValue" : 20000,
+		"growth" : 15,
+		"horde" : 0,
+		"hitPoints" : 2000,
+		"speed" : 4,
+		"attack" : 0,
+		"defense" : 10,
+		"damage" : {
+			"min" : 0,
+			"max" : 0
+		}
+	},
+	"wake-of-gods.messengersandemissaries:emissaryOfLore" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM163G",
+			"iconLarge" : "fredUnits/163Large",
+			"iconSmall" : "fredUnits/163Small",
+			"map" : "fredUnits/ZMM163G",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 2.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Emissary of Lore",
+			"plural" : "Emissaries of Lore"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 30000
+		},
+		"fightValue" : 10,
+		"aiValue" : 20000,
+		"growth" : 15,
+		"horde" : 0,
+		"hitPoints" : 2000,
+		"speed" : 4,
+		"attack" : 0,
+		"defense" : 10,
+		"damage" : {
+			"min" : 0,
+			"max" : 0
+		}
+	},
+	"wake-of-gods.messengersandemissaries:fireMessenger" : {
+		"graphics" : {
+			"animation" : "fredUnits/CFELEM",
+			"iconLarge" : "fredUnits/164Large",
+			"iconSmall" : "fredUnits/114Small",
+			"map" : "fredUnits/AVWELMF0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/FIRMATTK.wav",
+			"defend" : "fredUnits/FIRMDFND.wav",
+			"killed" : "fredUnits/FIRMKILL.wav",
+			"move" : "fredUnits/FIRMMOVE.wav",
+			"wince" : "fredUnits/FIRMWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Fire Messenger",
+			"plural" : "Fire Messengers"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 750
+		},
+		"fightValue" : 775,
+		"aiValue" : 775,
+		"growth" : 2,
+		"horde" : 0,
+		"hitPoints" : 70,
+		"speed" : 5,
+		"attack" : 14,
+		"defense" : 12,
+		"damage" : {
+			"min" : 13,
+			"max" : 18
+		},
+		"abilities" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"wake-of-gods.messengersandemissaries:earthMessenger" : {
+		"graphics" : {
+			"animation" : "fredUnits/CEELEM",
+			"iconLarge" : "fredUnits/165Large",
+			"iconSmall" : "fredUnits/113Small",
+			"map" : "fredUnits/AVWELME0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/EARMATTK.wav",
+			"defend" : "fredUnits/EARMDFND.wav",
+			"killed" : "fredUnits/EARMKILL.wav",
+			"move" : "fredUnits/EARMMOVE.wav",
+			"wince" : "fredUnits/EARMWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Earth Messenger",
+			"plural" : "Earth Messengers"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 750
+		},
+		"fightValue" : 775,
+		"aiValue" : 775,
+		"growth" : 2,
+		"horde" : 0,
+		"hitPoints" : 70,
+		"speed" : 5,
+		"attack" : 13,
+		"defense" : 14,
+		"damage" : {
+			"min" : 10,
+			"max" : 14
+		}
+	},
+	"wake-of-gods.messengersandemissaries:airMessenger" : {
+		"graphics" : {
+			"animation" : "fredUnits/CAELEM",
+			"iconLarge" : "fredUnits/166Large",
+			"iconSmall" : "fredUnits/112Small",
+			"map" : "fredUnits/AVWELMA0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.5,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/AIRMATTK.wav",
+			"defend" : "fredUnits/AIRMDFND.wav",
+			"killed" : "fredUnits/AIRMKILL.wav",
+			"move" : "fredUnits/AIRMMOVE.wav",
+			"wince" : "fredUnits/AIRMWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Air Messenger",
+			"plural" : "Air Messengers"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 750
+		},
+		"fightValue" : 775,
+		"aiValue" : 775,
+		"growth" : 2,
+		"horde" : 0,
+		"hitPoints" : 70,
+		"speed" : 6,
+		"attack" : 13,
+		"defense" : 12,
+		"damage" : {
+			"min" : 10,
+			"max" : 14
+		},
+		"abilities" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"wake-of-gods.messengersandemissaries:waterMessenger" : {
+		"graphics" : {
+			"animation" : "fredUnits/CWELEM",
+			"iconLarge" : "fredUnits/167Large",
+			"iconSmall" : "fredUnits/115Small",
+			"map" : "fredUnits/AVWELMW0",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.87,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/WATMATTK.wav",
+			"defend" : "fredUnits/WATMDFND.wav",
+			"killed" : "fredUnits/WATMKILL.wav",
+			"move" : "fredUnits/WATMMOVE.wav",
+			"wince" : "fredUnits/WATMWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Water Messenger",
+			"plural" : "Water Messengers"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 750
+		},
+		"fightValue" : 775,
+		"aiValue" : 775,
+		"growth" : 2,
+		"horde" : 0,
+		"hitPoints" : 80,
+		"speed" : 5,
+		"attack" : 13,
+		"defense" : 12,
+		"damage" : {
+			"min" : 10,
+			"max" : 14
+		},
+		"doubleWide" : true
+	},
+	"wake-of-gods.creatures:gorynych" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM168DG",
+			"iconLarge" : "fredUnits/168Large",
+			"iconSmall" : "fredUnits/168Small",
+			"map" : "fredMaps/ZMM168G",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/TROLATTK.wav",
+			"defend" : "fredUnits/TROLDFND.wav",
+			"killed" : "fredUnits/TROLKILL.wav",
+			"move" : "fredUnits/TROLMOVE.wav",
+			"wince" : "fredUnits/TROLWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Demilich",
+			"plural" : "Demiliches"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 13,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 20000
+		},
+		"fightValue" : 40000,
+		"aiValue" : 55000,
+		"growth" : 1,
+		"horde" : 1,
+		"hitPoints" : 900,
+		"speed" : 16,
+		"attack" : 45,
+		"defense" : 45,
+		"damage" : {
+			"min" : 50,
+			"max" : 80
+		},
+		"shots" : 0,
+		"doubleWide" : false,
+		"abilities#override" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			},
+			"fred1MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred2UNDEAD" : {
+				"type" : "UNDEAD"
+			},
+			"fred3BLOCKS_RETALIATION" : {
+				"type" : "BLOCKS_RETALIATION"
+			},
+			"fred4FEARFUL" : {
+				"type" : "FEARFUL",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
+					"OPPOSITE_SIDE"
+				],
+				"val" : 10
+			},
+			"fred5FEARFUL" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0
+			},
+			"fred6CASTS" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"fred7BATTLE_EVENT_TRIGGER" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "rebirth",
+				"val" : 20
+			},
+			"fred8SPELL_BEFORE_ATTACK" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "curse",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			},
+			"fred9SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "paralyze",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			}
+		}
+	},
+	"wake-of-gods.creatures:warZealot" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM169ZL",
+			"iconLarge" : "fredUnits/169Large",
+			"iconSmall" : "fredUnits/169Small",
+			"map" : "fredMaps/ZMM169Z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 2.0,
+				"attack" : 2.5
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/SLUGATTK.wav",
+			"defend" : "fredUnits/SLUGDFND.wav",
+			"killed" : "fredUnits/SLUGKILL.wav",
+			"move" : "fredUnits/SLUGMOVE.wav",
+			"wince" : "fredUnits/SLUGWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Tunnel Slug",
+			"plural" : "Tunnel Slugs"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 13000
+		},
+		"fightValue" : 20000,
+		"aiValue" : 25000,
+		"growth" : 4,
+		"horde" : 0,
+		"hitPoints" : 600,
+		"speed" : 6,
+		"attack" : 30,
+		"defense" : 20,
+		"damage" : {
+			"min" : 10,
+			"max" : 20
+		},
+		"shots" : 0,
+		"doubleWide" : true,
+		"abilities#override" : {
+			"fred0MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred1NO_MORALE" : {
+				"type" : "NO_MORALE"
+			},
+			"fred2SPELL_IMMUNITY" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "blind"
+			},
+			"fred3SPELL_IMMUNITY" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "slow"
+			}
+		}
+	},
+	"wake-of-gods.creatures:arcticSharpshooter" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM170SW",
+			"iconLarge" : "fredUnits/170Large",
+			"iconSmall" : "fredUnits/170Small",
+			"map" : "fredUnits/ZMM170S",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/MERMATTK.wav",
+			"defend" : "fredUnits/MERMDFND.wav",
+			"killed" : "fredUnits/MERMKILL.wav",
+			"move" : "fredUnits/MERMMOVE.wav",
+			"wince" : "fredUnits/MERMWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Mermaid",
+			"plural" : "Mermaids"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 225
+		},
+		"fightValue" : 195,
+		"aiValue" : 331,
+		"growth" : 7,
+		"horde" : 0,
+		"hitPoints" : 15,
+		"speed" : 7,
+		"attack" : 9,
+		"defense" : 5,
+		"damage" : {
+			"min" : 3,
+			"max" : 5
+		},
+		"shots" : 0,
+		"doubleWide" : true,
+		"abilities#override" : {}
+	},
+	"wake-of-gods.creatures:lavaSharpshooter" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM171SR",
+			"iconLarge" : "fredUnits/171Large",
+			"iconSmall" : "fredUnits/171Small",
+			"map" : "fredUnits/ZMM171S",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.02,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/DRYDATTK.wav",
+			"defend" : "fredUnits/DRYDDFND.wav",
+			"killed" : "fredUnits/DRYDKILL.wav",
+			"move" : "fredUnits/DRYDMOVE.wav",
+			"wince" : "fredUnits/DRYDWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Dryad",
+			"plural" : "Dryads"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 225
+		},
+		"fightValue" : 195,
+		"aiValue" : 331,
+		"growth" : 7,
+		"horde" : 0,
+		"hitPoints" : 15,
+		"speed" : 7,
+		"attack" : 9,
+		"defense" : 5,
+		"damage" : {
+			"min" : 3,
+			"max" : 5
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"wake-of-gods.creatures:nightmare" : {
+		"graphics" : {
+			"animation" : "FMONSZ02",
+			"iconLarge" : "fredUnits/172Large",
+			"iconSmall" : "fredUnits/172Small",
+			"map" : "FMONS002",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/ARACATTK.wav",
+			"defend" : "fredUnits/ARACDFND.wav",
+			"killed" : "fredUnits/ARACKILL.wav",
+			"move" : "fredUnits/ARACMOVE.wav",
+			"wince" : "fredUnits/ARACWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Arachnid",
+			"plural" : "Arachnids"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 1500
+		},
+		"fightValue" : 2050,
+		"aiValue" : 2400,
+		"growth" : 7,
+		"horde" : 0,
+		"hitPoints" : 110,
+		"speed" : 9,
+		"attack" : 18,
+		"defense" : 16,
+		"damage" : {
+			"min" : 20,
+			"max" : 24
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred1SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "poison",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			},
+			"fred2SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "paralyze",
+				"val" : 100,
+				"addInfo" : [
+					2,
+					0
+				]
+			}
+		}
+	},
+	"wake-of-gods.creatures:santaGremlin" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM173M",
+			"iconLarge" : "fredUnits/173Large",
+			"iconSmall" : "fredUnits/173Small",
+			"map" : "fredUnits/ZMM173M",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/CTHUATTK.wav",
+			"defend" : "fredUnits/CTHUDFND.wav",
+			"killed" : "fredUnits/CTHUKILL.wav",
+			"move" : "fredUnits/CTHUMOVE.wav",
+			"wince" : "fredUnits/CTHUWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Cthulhi",
+			"plural" : "Cthulhi"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 1500
+		},
+		"fightValue" : 1200,
+		"aiValue" : 1200,
+		"growth" : 5,
+		"horde" : 5,
+		"hitPoints" : 150,
+		"speed" : 7,
+		"attack" : 13,
+		"defense" : 13,
+		"damage" : {
+			"min" : 11,
+			"max" : 15
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0MIND_IMMUNITY" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fred1FLYING" : {
+				"type" : "FLYING"
+			},
+			"fred2BLOCKS_RETALIATION" : {
+				"type" : "BLOCKS_RETALIATION"
+			},
+			"fred3SPELL_AFTER_ATTACK" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "sorrow",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					0
+				]
+			},
+			"fred4HATE" : {
+				"type" : "HATE",
+				"subtype" : "boar",
+				"val" : 20
+			}
+		}
+	},
+	"wake-of-gods.creatures:sylvanCentaur" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM192Z",
+			"iconLarge" : "fredUnits/192Large",
+			"iconSmall" : "fredUnits/192Small",
+			"map" : "fredMaps/ZMM192Z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/ASSIATTK.wav",
+			"defend" : "fredUnits/ASSIDFND.wav",
+			"killed" : "fredUnits/ASSIKILL.wav",
+			"move" : "fredUnits/ASSIMOVE.wav",
+			"wince" : "fredUnits/ASSIWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Ayssid",
+			"plural" : "Ayssids"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 600
+		},
+		"fightValue" : 790,
+		"aiValue" : 1027,
+		"growth" : 3,
+		"horde" : 0,
+		"hitPoints" : 60,
+		"speed" : 9,
+		"attack" : 10,
+		"defense" : 8,
+		"damage" : {
+			"min" : 8,
+			"max" : 16
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0FLYING" : {
+				"type" : "FLYING"
+			}
+		}
+	},
+	"wake-of-gods.creatures:wogSorceress" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM193Z",
+			"iconLarge" : "fredUnits/193Large",
+			"iconSmall" : "fredUnits/193Small",
+			"map" : "fredUnits/ZMM193Z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 2.0,
+				"attack" : 1.5
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/SPUKATTK.wav",
+			"defend" : "fredUnits/SPUKDFND.wav",
+			"killed" : "fredUnits/SPUKKILL.wav",
+			"move" : "fredUnits/SPUKMOVE.wav",
+			"wince" : "fredUnits/SPUKWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Yeti",
+			"plural" : "Yeti"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 1500
+		},
+		"fightValue" : 3162,
+		"aiValue" : 3162,
+		"growth" : 1,
+		"horde" : 0,
+		"hitPoints" : 160,
+		"speed" : 6,
+		"attack" : 17,
+		"defense" : 17,
+		"damage" : {
+			"min" : 30,
+			"max" : 50
+		},
+		"shots" : 0,
+		"abilities#override" : {
+			"fred0SPELL_IMMUNITY" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "iceBolt"
+			},
+			"fred1SPELL_IMMUNITY" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "frostRing"
+			},
+			"fred2NO_MELEE_PENALTY" : {
+				"type" : "NO_MELEE_PENALTY"
+			}
+		}
+	},
+	"wake-of-gods.creatures:werewolf" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM194Z",
+			"iconLarge" : "fredUnits/194Large",
+			"iconSmall" : "fredUnits/194Small",
+			"map" : "fredUnits/ZMM194Z",
+			"timeBetweenFidgets" : 0.8,
+			"animationTime" : {
+				"walk" : 0.8,
+				"attack" : 0.8
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/WEREATTK.wav",
+			"defend" : "fredUnits/WEREDFND.wav",
+			"killed" : "fredUnits/WEREKILL.wav",
+			"move" : "fredUnits/WEREMOVE.wav",
+			"wince" : "fredUnits/WEREWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Werewolf",
+			"plural" : "Werewolves"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 300
+		},
+		"fightValue" : 460,
+		"aiValue" : 460,
+		"growth" : 4,
+		"horde" : 0,
+		"hitPoints" : 35,
+		"speed" : 7,
+		"attack" : 10,
+		"defense" : 12,
+		"damage" : {
+			"min" : 6,
+			"max" : 9
+		}
+	},
+	"wake-of-gods.creatures:hellSteed" : {
+		"graphics" : {
+			"animation" : "fredUnits/ZM195Z",
+			"iconLarge" : "fredUnits/195Large",
+			"iconSmall" : "fredUnits/195Small",
+			"map" : "fredMaps/ZMM195Z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1.0
+			}
+		},
+		"sound" : {
+			"attack" : "fredUnits/SATYATTK.wav",
+			"defend" : "fredUnits/SATYDFND.wav",
+			"killed" : "fredUnits/SATYKILL.wav",
+			"move" : "fredUnits/SATYMOVE.wav",
+			"wince" : "fredUnits/SATYWNCE.wav"
+		},
+		"name" : {
+			"singular" : "Satyr",
+			"plural" : "Satyrs"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 0,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 200
+		},
+		"fightValue" : 324,
+		"aiValue" : 351,
+		"growth" : 7,
+		"horde" : 3,
+		"hitPoints" : 25,
+		"speed" : 6,
+		"attack" : 8,
+		"defense" : 8,
+		"damage" : {
+			"min" : 3,
+			"max" : 6
+		},
+		"shots" : 0,
+		"doubleWide" : false,
+		"abilities#override" : {
+			"fred0SPELL_SCHOOL_IMMUNITY" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
+			},
+			"fred1BATTLE_EVENT_TRIGGER" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"addInfo" : {
+					"spell" : "mirth",
+					"massive" : false
+				},
+				"subtype" : "enchanted",
+				"val" : 3
+			}
+		}
+	},
+	"wake-of-gods.creatures:dracolich" : {
+		"graphics" : {
+			"animation" : "creatures/dracolich/zm196z",
+			"iconLarge" : "fredUnits/196Large",
+			"iconSmall" : "fredUnits/196Small",
+			"map" : "creatures/dracolich/zmm196z",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"attack" : 1.0
+			}
+		},
+		"name" : {
+			"singular" : "Dracolich",
+			"plural" : "Dracoliches"
+		},
+		"cost" : {
+			"wood" : 0,
+			"mercury" : 15,
+			"ore" : 0,
+			"sulfur" : 0,
+			"crystal" : 0,
+			"gems" : 0,
+			"gold" : 25000
+		},
+		"fightValue" : 40000,
+		"aiValue" : 55000,
+		"growth" : 1,
+		"horde" : 1,
+		"hitPoints" : 800,
+		"speed" : 16,
+		"attack" : 45,
+		"defense" : 45,
+		"damage" : {
+			"min" : 50,
+			"max" : 80
+		},
+		"shots" : 0,
+		"abilities" : {
+			"canFly" : null,
+			"canShoot" : null,
+			"deathCloud" : null
+		}
+	}
 }

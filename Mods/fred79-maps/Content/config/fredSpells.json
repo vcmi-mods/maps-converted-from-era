@@ -1,14 +1,14 @@
 {
-  "core:frenzy": {
-    "power": 200
-  },
-  "core:berserk": {
-    "power": 200
-  },
-  "core:hypnotize": {
-    "power": 200
-  },
-  "core:forgetfulness": {
-    "power": 200
-  }
+	"core:frenzy" : {
+		"power" : 200
+	},
+	"core:berserk" : {
+		"power" : 200
+	},
+	"core:hypnotize" : {
+		"power" : 200
+	},
+	"core:forgetfulness" : {
+		"power" : 200
+	}
 }
