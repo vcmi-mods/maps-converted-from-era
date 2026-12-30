@@ -1,0 +1,1071 @@
+{
+  "fredHatchling9": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling9": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:azureDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:azureDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:azureDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DRAGEGG5": {
+            "animation": "fredMaps/DRAGEGG5",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling11": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling11": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:crystalDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:crystalDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:crystalDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "CRDRGEGG": {
+            "animation": "fredMaps/CRDRGEGG",
+            "mask": [
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredStorageBarrel": {
+    "name": "Storage Barrel",
+    "handler": "configurable",
+    "types": {
+      "fredStorageBarrel": {
+        "name": "Storage Barrel",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 30
+            },
+            "removeObject": true,
+            "message": "The barrel is filled with rocks. A decoy!"
+          },
+          {
+            "appearChance": {
+              "min": 30,
+              "max": 42
+            },
+            "removeObject": true,
+            "message": "You crack open the sealed barrel and find valuable resources!",
+            "resources": {
+              "wood": 10
+            }
+          },
+          {
+            "appearChance": {
+              "min": 42,
+              "max": 53
+            },
+            "removeObject": true,
+            "message": "You crack open the sealed barrel and find valuable resources!",
+            "resources": {
+              "mercury": 5
+            }
+          },
+          {
+            "appearChance": {
+              "min": 53,
+              "max": 65
+            },
+            "removeObject": true,
+            "message": "You crack open the sealed barrel and find valuable resources!",
+            "resources": {
+              "ore": 10
+            }
+          },
+          {
+            "appearChance": {
+              "min": 65,
+              "max": 77
+            },
+            "removeObject": true,
+            "message": "You crack open the sealed barrel and find valuable resources!",
+            "resources": {
+              "sulfur": 5
+            }
+          },
+          {
+            "appearChance": {
+              "min": 77,
+              "max": 88
+            },
+            "removeObject": true,
+            "message": "You crack open the sealed barrel and find valuable resources!",
+            "resources": {
+              "crystal": 5
+            }
+          },
+          {
+            "appearChance": {
+              "min": 88,
+              "max": 100
+            },
+            "removeObject": true,
+            "message": "You crack open the sealed barrel and find valuable resources!",
+            "resources": {
+              "gems": 5
+            }
+          }
+        ],
+        "templates": {
+          "WBUU": {
+            "animation": "fredMaps/WBUU",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "WBNW": {
+            "animation": "fredMaps/WBNW",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "WBNE": {
+            "animation": "fredMaps/WBNE",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "WBWW": {
+            "animation": "fredMaps/WBWW",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "WBNN": {
+            "animation": "fredMaps/WBNN",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VVA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "BBRRL02": {
+            "animation": "fredMaps/BBRRL02",
+            "mask": [
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "BBRRL05": {
+            "animation": "fredMaps/BBRRL05",
+            "mask": [
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "BBRRL01": {
+            "animation": "fredMaps/BBRRL01",
+            "mask": [
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "BBRRL04": {
+            "animation": "fredMaps/BBRRL04",
+            "mask": [
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "BBRRL03": {
+            "animation": "fredMaps/BBRRL03",
+            "mask": [
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "sounds": {
+          "removal": [
+            "PICKUP01",
+            "PICKUP02",
+            "PICKUP03",
+            "PICKUP04",
+            "PICKUP05",
+            "PICKUP06",
+            "PICKUP07"
+          ]
+        }
+      }
+    }
+  },
+  "fredDragonArena5": {
+    "name": "Dragon Arena",
+    "handler": "configurable",
+    "types": {
+      "fredDragonArena5": {
+        "name": "Dragon Arena",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 30
+            },
+            "guards": [
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              }
+            ],
+            "resources": {
+              "gold": 4000
+            },
+            "message": "You have defeated the dragons!"
+          },
+          {
+            "appearChance": {
+              "min": 30,
+              "max": 60
+            },
+            "guards": [
+              {
+                "type": "core:greenDragon",
+                "amount": 2
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 2
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 2
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 2
+              }
+            ],
+            "resources": {
+              "gold": 8000
+            },
+            "message": "You have defeated the dragons!"
+          },
+          {
+            "appearChance": {
+              "min": 60,
+              "max": 90
+            },
+            "guards": [
+              {
+                "type": "core:greenDragon",
+                "amount": 3
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 3
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 3
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 3
+              }
+            ],
+            "resources": {
+              "gold": 12000
+            },
+            "message": "You have defeated the dragons!"
+          },
+          {
+            "appearChance": {
+              "min": 90,
+              "max": 100
+            },
+            "guards": [
+              {
+                "type": "core:greenDragon",
+                "amount": 4
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 4
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 4
+              },
+              {
+                "type": "core:greenDragon",
+                "amount": 4
+              }
+            ],
+            "resources": {
+              "gold": 16000
+            },
+            "message": "You have defeated the dragons!"
+          }
+        ],
+        "templates": {
+          "GRENDRAR": {
+            "animation": "fredMaps/GRENDRAR",
+            "mask": [
+              "VVVV",
+              "VBBB",
+              "VBAB"
+            ],
+            "visitableFrom": [
+              "---",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "guardsLayout": "creatureBankWide",
+        "onGuardedMessage": "In the Dragon Arena you risk your life against dragons. Enter?",
+        "onVisitedMessage": "The arena is empty."
+      }
+    }
+  },
+  "fredHatchling7": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling7": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:blackDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:blackDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:blackDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DRAGEGG4": {
+            "animation": "fredMaps/DRAGEGG4",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling20": {
+    "name": "Strange Nest",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling20": {
+        "name": "Strange Nest",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "wake-of-gods.creatures:nightmare",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "wake-of-gods.creatures:nightmare",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "wake-of-gods.creatures:nightmare",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DOCCNMV": {
+            "animation": "fredMaps/DOCCNMV",
+            "mask": [
+              "VV",
+              "AB"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          },
+          "DOCCNMR": {
+            "animation": "fredMaps/DOCCNMR",
+            "mask": [
+              "VV",
+              "BA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange nest is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling8": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling8": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "wake-of-gods.level8units:darknessDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "wake-of-gods.level8units:darknessDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "wake-of-gods.level8units:darknessDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "SHDDRGEG": {
+            "animation": "fredMaps/SHDDRGEG",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling5": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling5": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:redDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:redDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:redDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DRAGEGG1": {
+            "animation": "fredMaps/DRAGEGG1",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling6": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling6": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:greenDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DRAGEGG2": {
+            "animation": "fredMaps/DRAGEGG2",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling10": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling10": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:rustDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:rustDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:rustDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DRAGEGG6": {
+            "animation": "fredMaps/DRAGEGG6",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling21": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling21": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:goldDragon",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:goldDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:goldDragon",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "DRAGEGG3": {
+            "animation": "fredMaps/DRAGEGG3",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  },
+  "fredHatchling13": {
+    "name": "Strange Egg",
+    "handler": "configurable",
+    "types": {
+      "fredHatchling13": {
+        "name": "Strange Egg",
+        "visitMode": "once",
+        "selectMode": "selectFirst",
+        "rewards": [
+          {
+            "appearChance": {
+              "min": 0,
+              "max": 50
+            },
+            "guards": [
+              {
+                "type": "core:hydra",
+                "amount": 1
+              }
+            ],
+            "creatures": [
+              {
+                "type": "core:hydra",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          },
+          {
+            "appearChance": {
+              "min": 50,
+              "max": 100
+            },
+            "creatures": [
+              {
+                "type": "core:hydra",
+                "amount": 1
+              }
+            ],
+            "removeObject": true,
+            "message": "The hatchling offers to join your ranks."
+          }
+        ],
+        "templates": {
+          "HYDRAEGG": {
+            "animation": "fredMaps/HYDRAEGG",
+            "mask": [
+              "VV",
+              "VA"
+            ],
+            "visitableFrom": [
+              "+++",
+              "+-+",
+              "+++"
+            ],
+            "zIndex": 0
+          }
+        },
+        "canRefuse": true,
+        "removable": true,
+        "blockedVisitable": true,
+        "visitableFromTop": true,
+        "onGuardedMessage": "This strange egg is protected. Fight the guardian?",
+        "guardsLayout": "default"
+      }
+    }
+  }
+}

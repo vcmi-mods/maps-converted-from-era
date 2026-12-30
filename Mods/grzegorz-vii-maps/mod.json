@@ -1,0 +1,18 @@
+{
+  "name": "Grzegorz VII Maps",
+  "author": "Grzegorz VII",
+  "version": "0.2.0",
+  "modType": "Maps",
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "depends": [
+    "fred79-objects",
+    "wake-of-gods.mapsupport"
+  ],
+  "conflicts": [
+    "maps-converted-from-era.fred79-maps"
+  ],
+  "description": "Black Forest, Cronnarch's Wrath and Local Affairs. English by default. Polish text available for Black Forest and Local Affairs. ERA WoG settings are not applied.",
+  "keepDisabled": true
+}
